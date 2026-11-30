@@ -1,12 +1,11 @@
 ---
 title: Configure a WhatsApp channel through Twilio
 description: Learn how to configure the WhatsApp channel through Twilio, including sandbox and production checklists, message templates, the 24-hour session rule, and validation steps.
-ms.date: 10/30/2026
+ms.date: 11/30/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
-ms.collection:
 ms.custom: bap-template
 ---
 
@@ -27,14 +26,15 @@ Use this article to:
 - Validate your setup.
 
 > [!IMPORTANT]
-> - From June 2026, usernames and a new customer identifier called the Business-Scoped User ID are being released for WhatsApp. For updates on the timeline for this change, refer to [WhatsApp Business-Scoped User IDs](https://developers.facebook.com/documentation/business-messaging/whatsapp/business-scoped-user-ids/) in the Meta documentation.
+> - Usernames and a new customer identifier called the Business-Scoped User ID are now available for WhatsApp. Learn more in [WhatsApp Business-Scoped User IDs](https://developers.facebook.com/documentation/business-messaging/whatsapp/business-scoped-user-ids/) in the Meta documentation.
 > - WhatsApp assigns a Business-Scoped User ID to every user that interacts with your organization. When a user adopts a WhatsApp username, their phone number is no longer sent, and their Business-Scoped User ID acts as the primary identifier.
 > - With this change, the Contact Book is enabled by default for your business WhatsApp account. By keeping your Contact Book enabled, you preserve your ability to identify customers by phone number even after they adopt a username. If you disable the Contact Book, the phone number is permanently lost as an identifier for the WhatsApp customer.
-> - After a customer’s phone number is no longer available, the system displays their first and last name if linked to a contact record. Otherwise, the system shows "Visitor."
+> - After a customer's phone number is no longer available, the system displays their first and last name if they're linked to a contact record. Otherwise, the system shows "Visitor."
 > - **What action do I need to take?**
->   - Review your routing rules. Any custom routing rules that have conditions on phone number patterns like country/region code–based routing will not match Business-Scoped User ID-only conversations. Add a fallback rule to ensure these conversations are routed correctly. Business-Scoped User ID will be prefixed with two-letter country code and a period, followed by up to 128 alphanumeric characters (for example, US.13491208655302741918)
->   - Review any integrations or automation workflows like Power Automate flows that rely on phone numbers for customer identification and update them to handle Business-Scoped User ID. 
->   - Review context variables in your AI agents. If you use msdyn_CustomerPhoneNumber in your AI agent configuration, update your logic to also handle scenarios where the Business-Scoped User ID only is available.<br>
+>   - Review your routing rules. Custom routing rules that have conditions on phone number patterns, such as routing based on country or region code, don't match conversations that only have a Business-Scoped User ID. Add a fallback rule to ensure these conversations are routed correctly. A Business-Scoped User ID starts with a two-letter country code and a period, followed by up to 128 alphanumeric characters (for example, US.13491208655302741918).
+>   - Review any integrations or automation workflows, such as Power Automate flows, that rely on phone numbers for customer identification, and update them to handle Business-Scoped User IDs.
+>   - Review context variables in your AI agents. If you use msdyn_CustomerPhoneNumber in your AI agent configuration, update your logic to also handle scenarios where only the Business-Scoped User ID is available.
+>
 > Learn more in [WhatsApp usernames](https://www.twilio.com/docs/whatsapp/key-concepts#whatsapp-usernames).
 
 ## Choose sandbox or production
@@ -172,7 +172,7 @@ Learn more in [Create a content template](https://www.twilio.com/docs/content/cr
     - [Post-conversation survey](configure-post-conversation-survey.md)
 1. On the **User features** page, set **File attachments** to **On**, and then select the checkboxes for the attachments you want to allow. Learn more in [Enable file attachments](enable-file-attachments.md).
     - **Customers can send file attachments**
-    - **Representatives can send file attachments**
+    - **Customer service representatives can send file attachments**
 1. On the **Summary** page, verify the settings, and then select **Finish**.
 1. Configure routing rules. Learn more in [Configure work classification](configure-work-classification.md).
 1. Configure work distribution. Learn more in [Work distribution settings](create-workstreams.md#configure-work-distribution).
@@ -210,14 +210,14 @@ Configure templates so that representatives can contact customers after the 24-h
 
 ## Related information
 
-[Understand and create workstreams](../work-streams-introduction.md)  
+[Create and manage workstreams](create-workstreams.md)  
 [Configure automated messages](configure-automated-message.md)  
-[Configure a post-conversation survey](configure-post-conversation-survey.md)  
-[Skill-based routing](overview-skill-work-distribution.md)  
+[Configure a post-conversation survey using Customer Voice](configure-post-conversation-survey.md)  
+[Overview of skill-based routing](overview-skill-work-distribution.md)  
 [Create message templates](create-message-templates.md)  
 [Delete a configured channel](delete-channel.md)  
 [Support for live chat and asynchronous channels](card-support-in-channels.md)  
-[Configure outbound messaging in Dynamics 365 Contact Center](outbound-messaging.md)  
+[Configure outbound messaging](outbound-messaging.md)  
 [Overview of channels](../use/channels.md)  
 [Provision channels in Dynamics 365 Contact Center](/dynamics365/contact-center/implement/provision-channels)
 

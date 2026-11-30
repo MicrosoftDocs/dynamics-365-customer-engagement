@@ -1,7 +1,7 @@
 ---
 title: Configure the inbox
 description: Learn how to enable the inbox, use the preconfigured views, and create custom inbox views, sorting, and cards for customer service representatives in Copilot Service admin center.
-ms.date: 10/29/2026
+ms.date: 11/30/2026
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
@@ -15,7 +15,7 @@ ms.custom: bap-template
 [!INCLUDE[cc-feature-availability-embedded-yes](../../includes/cc-feature-availability-embedded-yes.md)]
 
 > [!NOTE]
-> Case is applicable to Customer Service only.
+> The case record type applies to Customer Service only.
 
 As an administrator, you can [configure the inbox setting](#configure-the-inbox-setting-for-representatives) so that when your customer service representatives (representatives) open Copilot Service workspace, they can select the inbox icon to show all the cases, conversations, and records that are assigned to them. The inbox is designed to help representatives efficiently work on high-velocity tasks and promote inbox sessions to regular sessions when they need more time to resolve cases and complete their conversations.
 
@@ -41,18 +41,18 @@ The following asynchronous channels are available in the conversation inbox:
 - WhatsApp
 - Teams
 
-## Live chat and voice channel in inbox
+## Prerequisites
 
-The live conversation settings in the inbox are as follows:
+Channel providers must have **All active channels** set to **On** to use and configure the chat setting in the inbox.
+
+## Live chat and voice channels in the inbox
+
+Live chat and voice work items behave as follows in the inbox:
 
 - When a representative accepts a live work item, the inbox adds that item to the relevant view, regardless of whether the representative is using the inbox at the time.
 - Voice calls always open as a new session with the card added to the inbox for awareness.
 - Live work item cards have a "live" visual indicator.
 - Live work item unread counts accrue to the unread count on the view.
-
-## Prerequisites
-
-Channel providers must have **All active channels** set to **On** to use and configure the chat setting in the inbox.
 
 ## Configure the inbox setting for representatives
 
@@ -76,7 +76,7 @@ Configure the inbox by editing the experience profile in Copilot Service admin c
      - Resolved
    - **Email**: Available when you select the email record type. Select the options you want to include:
      - **Assigned to me**: Emails sent to me, Emails assigned to me
-     - **Unassigned**: Emails in my team, Emails in my queues, Emails in a shared mailbox
+     - **Unassigned**: Emails in my teams, Emails in my queues, Emails in a shared mailbox
    - **Representative visibility**: Select **Show** to display the view to representatives, or **Hide** to keep the view hidden.
 
 ## Preconfigured inbox views
@@ -85,10 +85,9 @@ When you turn on the inbox, you get the following views by default.
 
 | View | What it shows |
 |------|---------------|
-| **Cases** | All cases that the representative owns, including active and resolved cases. |
-| **Assigned Conversations** | All conversations assigned to the representative, including active and closed conversations. |
-| **Resolved Conversations** | Closed conversations where the representative was the primary representative. |
-| **Unassigned Conversations** | Active conversations and emails in the teams or queues that the representative is a member of. Representatives can assign conversations to themselves and reply to emails directly from this view. |
+| **My work items** | Work items that the representative can act on, such as assigned conversations, cases, and voicemails, and emails where the representative is a recipient or the owner. |
+| **Open work items** | Work items that the representative can pick up, such as unassigned conversations and voicemails, and cases and emails in the representative's teams or private queues. |
+| **Closed work items** | Work items that are already resolved, such as closed cases and resolved conversations and voicemails. |
 
 Inbox views refresh automatically every five minutes. Representatives can refresh a view manually by selecting the **Refresh** icon.
 
@@ -99,7 +98,9 @@ If the preconfigured views don't meet your needs, [configure custom views](#conf
 Use the channel-focused inbox to control how incoming persistent, live chat, asynchronous chat, social, and SMS conversations are routed and displayed for representatives.
 
 The channel-focused inbox works as follows:
-- Changes apply to all users across an organization, and to all app profiles and conversation types except voice.
+
+- Changes apply to the representatives in the experience profile that you configure. An experience profile can include everyone in your organization or only specific users.
+- Changes apply to all conversation types except voice.
 - The feature affects persistent, live, asynchronous, and synchronous conversations.
 - Voice calls always open in a new session tab.
 
@@ -172,13 +173,13 @@ Configure a custom sort option for the inbox so that representatives can sort by
 1. On the **Profile** page, in **Inbox**, select **Edit**.
 1. In the **Edit view** pane, in the **Sort** section, select the entity and attributes, along with sort order.
 
-      :::image type="content" source="../media/custom-sort-inbox.png" alt-text="Screenshot of the custom sort option in the Edit view pane for the inbox."::: 
+      :::image type="content" source="../media/custom-sort-inbox.png" alt-text="Screenshot of the custom sort option in the Edit view pane for the inbox.":::
 
 1. Select **Save**.
 
 ## Bring your own entity to the inbox
 
-By default, the inbox supports entities such as case, emails, conversations, and voicemails. You can also bring your own entities into the inbox to create a more customized experience, tailored to the needs of your representatives.
+By default, the inbox supports record types such as cases, emails, conversations, and voicemails. You can also bring your own entities into the inbox to create a more customized experience, tailored to the needs of your representatives.
 
 1. In the site map of Copilot Service admin center, select **Workspaces**.
 1. On the **Workspaces** page, next to **Experience profiles**, select **Manage**, and then select the profile you want to edit.
@@ -204,12 +205,11 @@ Customize the card configuration to control how information displays on inbox ca
 
 To configure real-time translation for conversations in the inbox, go to [Enable real-time translation of conversations](enable-real-time-translation.md).
 
-
-### Related information
+## Related information
 
 [Use views and filters in the inbox](../use/inbox-views-filters.md)  
-[Create and use experience profiles](create-agent-experience-profile.md)  
+[Configure experience profiles](create-agent-experience-profile.md)  
 [Overview of experience profiles](overview.md)  
 [Use the inbox](../use/use-inbox.md)  
-[Create a personalized view in the inbox](../use/inbox-create-personalized-view.md)  
+[Create personalized inbox views](../use/inbox-create-personalized-view.md)  
 [Configure voicemail to manage inbound calls](voice-channel-voicemail.md)  

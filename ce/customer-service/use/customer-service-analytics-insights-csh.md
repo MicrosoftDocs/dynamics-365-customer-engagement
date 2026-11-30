@@ -1,7 +1,7 @@
 ---
 title: Customer Service dashboards
 description: Learn about the various dashboards and reports for historical operational metrics and KPIs to manage contact centers.
-ms.date: 10/29/2026
+ms.date: 11/30/2026
 ms.topic: overview
 author: lalexms
 ms.author: laalexan
@@ -42,11 +42,11 @@ The Agent dashboard shows charts and KPIs for individual service representatives
 
 [!INCLUDE[cc-navigation](../../includes/cc-navigation-cs.md)]
 
-## Filter information displayed on dashboard 
+## Filter information displayed on dashboard
 
-Use the filters to drill down to KPIs across the dashboard. Adjust the filters based on the insights that you're looking for. The available filters include **Duration**, **Channel**, **Queue**, **Agent**, and **Time zone**. 
+Use the filters to drill down to KPIs across the dashboard. Adjust the filters based on the insights that you're looking for. The available filters include **Duration**, **Channel**, **Queue**, **Agent**, and **Time zone**.
 
-Optionally, you can also add the **Business Unit** filter, which provides a consistent way to focus on a single business unit or compare multiple units. This filter can be configured through data model customization or by adjusting the visual under data measure for the dimension **DimBusinessUnit**. The **Business Unit** filter doesn't grant additional access; it simply restricts data visibility based on existing roles and business unit hierarchy. If a user doesn't have security permissions to view a business unit's data, selecting that business unit doesn't display any information.
+Optionally, you can also add the **Business Unit** filter, which provides a consistent way to focus on a single business unit or compare multiple units. To add this filter, use data model customization or adjust the visual under data measure for the **DimBusinessUnit** dimension. The **Business Unit** filter doesn't grant extra access. It only filters the data that users can already view based on their security roles and the business unit hierarchy. If a user doesn't have permission to view a business unit's data, selecting that business unit doesn't display any information.
 
 ## Reports refresh and data retention
 
@@ -73,22 +73,21 @@ The following tables are used for Customer Service historical analytics:
 - msfp_surveyresponse
 - msfp_question
 - msfp_questionresponse
-- Queue
-- QueueItem
-- Subject
-- SystemUser
+- queue
+- queueitem
+- subject
+- systemuser
 
 > [!NOTE]
-> A report might be blank if you customized any of the listed entities or aren't using out-of-the-box entities.
+> A report might be blank if you customized any of the listed tables or aren't using the out-of-the-box tables.
 
-### Related information
+## Related information
 
-[Use and customize analytics and insights](../administer/analytics_overview.md)    
-[Configure Customer Service insights for Customer Service Hub and Copilot Service workspace](../administer/configure-customer-service-analytics-insights-csh.md)   
-[Manage bookmarks](manage-bookmarks.md)  
+[Use and customize analytics and insights](../administer/analytics_overview.md)  
+[Configure analytics and insights dashboards](../administer/configure-customer-service-analytics-insights-csh.md)  
+[Manage bookmarks for reports](manage-bookmarks.md)  
 [Customize visual display](customize-reports.md#customize-visual-display)  
-[Customize data models of historical analytics reports in Customer Service](../administer/model-customize-reports.md)   
-[Tracked keywords in Dynamics 365 Sales](../../sales/dynamics365-sales-insights-app-home-page.md#tracked-keywords)    
-
+[Customize data models of historical and real-time analytics reports](../administer/model-customize-reports.md)  
+[Tracked keywords in Dynamics 365 Sales](../../sales/dynamics365-sales-insights-app-home-page.md#tracked-keywords)  
 
 [!INCLUDE[footer-include](../../includes/footer-banner.md)]

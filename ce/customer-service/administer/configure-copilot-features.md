@@ -5,7 +5,7 @@ author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
 ms.topic: how-to
-ms.date: 11/06/2026
+ms.date: 11/30/2026
 ms.update-cycle: 180-days
 ms.custom: bap-template
 ms.collection: bap-ai-copilot
@@ -14,7 +14,7 @@ ai-usage: ai-assisted
 
 # Manage Copilot features in Customer Service
 
-Copilot in Customer Service provides real-time AI assistance that helps customer service representatives (service representatives or representatives) automate tasks, resolve cases faster, and deliver better customer experiences. When you turn on Copilot features, representatives can respond to questions, compose emails, draft chat responses, and summarize cases and conversations in the Copilot Service workspace app.
+Copilot in Customer Service provides real-time AI assistance that helps customer service representatives (representatives) automate tasks, resolve cases faster, and deliver better customer experiences. When you turn on Copilot features, representatives can respond to questions, compose emails, draft chat responses, and summarize cases and conversations in the Copilot Service workspace app.
 
 This article helps administrators:
 
@@ -44,12 +44,12 @@ Use the following table to find the setting that controls what you want to do. T
 |--------------|--------------|-----------------|-------------------------|
 | Turn on Copilot features for an environment | Power Platform admin center | **Copilot** > **Settings** > **Copilot** (under **Dynamics 365 Customer Service**) > select the environment > **Edit setting** > **Enable AI-powered Copilot features** | [Enable Copilot features in Power Platform admin center](#enable-copilot-features-in-power-platform-admin-center) |
 | Use Copilot features in Customer Service Hub or custom apps | Power Platform admin center | **Enable AI-powered Copilot features** for the environment | [Enable Copilot features in Power Platform admin center](#enable-copilot-features-in-power-platform-admin-center) |
-| Use Copilot in a region where it isn't available in region by default | Power Platform admin center | Allow data movement across regions | [Region availability and data movement](#region-availability-and-data-movement) |
+| Use Copilot in a region where it isn't available by default | Power Platform admin center | Allow data movement across regions | [Region availability and data movement](#region-availability-and-data-movement) |
 | Fix throttling or unavailability caused by capacity constraints | Power Platform admin center | Allow data movement across regions | [Understand cross-region data movement](#understand-cross-region-data-movement) |
 | Let Microsoft capture and review Copilot data to improve features | Power Platform admin center | Data sharing for Dynamics 365 Copilot features | [Data sharing for Copilot features](#data-sharing-for-copilot-features) |
 | Accept the terms and continue setup | Copilot Service admin center | **Support experience** > **Productivity** > **Copilot settings**, or **Operations** > **Insights** > **Summaries** > **Opt in** | [Opt in to Copilot features](#opt-in-to-copilot-features) |
 | Stop using Copilot features | Copilot Service admin center | **Support experience** > **Productivity** > **Copilot settings**, or **Operations** > **Insights** > **Summaries** | [Opt out of Copilot features](#opt-out-of-copilot-features) |
-| Choose Copilot immersive or Copilot side pane for representatives | Copilot Service admin center | **Support experience** > **Productivity** > **Copilot settings** > **Manage** | [Configure Copilot experiences for representatives](#configure-copilot-experiences-for-representatives) |
+| Choose Copilot immersive or the Copilot help pane for representatives | Copilot Service admin center | **Support experience** > **Productivity** > **Copilot settings** > **Manage** | [Configure Copilot experiences for representatives](#configure-copilot-experiences-for-representatives) |
 | Enable next best actions with Customer Intent Agent | Copilot Service admin center | **Support experience** > **Productivity** > **Intent-based suggestions** > **Manage** | [Enable next best actions with Customer Intent Agent](#enable-next-best-actions-with-customer-intent-agent) |
 | Control which representatives get which Copilot features in Copilot Service workspace | Copilot Service admin center | Experience profiles | [Make Copilot available to representatives](#make-copilot-available-to-representatives) |
 | Configure Copilot behavior, email settings, and prompts for representatives | Copilot Service admin center | **Agents within Copilot** > **Customer Support** > **Settings** | [Configure Customer Support agent settings](#configure-customer-support-agent-settings) |
@@ -60,13 +60,13 @@ Use the following table to find the setting that controls what you want to do. T
 
 ## Prerequisites
 
-Before you set up Copilot features, ensure that you:
+Before you set up Copilot features, ensure that:
 
-- Have the System Administrator role.
-- Meet the licensing requirements for using the feature with production environments. Learn more in the [Dynamics 365 Licensing Guide](https://go.microsoft.com/fwlink/p/?LinkId=866544).
-- Use an environment geography that supports Copilot in region, or you allowed data movement across regions. Learn more in [Region availability and data movement](#region-availability-and-data-movement).
-- Verify that the languages your representatives use are supported. Learn more in [Language support for AI-based analytics and insights in Customer Service](cs-region-availability-service-limits.md#language-support-for-ai-based-analytics-and-insights-in-customer-service).
-- Assign representatives the Customer Service Representative role, or a custom role that includes the required privileges. Learn more in [Assign roles and privileges](#assign-roles-and-privileges).
+- You have the System Administrator role.
+- You meet the licensing requirements for using the feature with production environments. Learn more in the [Dynamics 365 Licensing Guide](https://go.microsoft.com/fwlink/p/?LinkId=866544).
+- Your environment geography supports Copilot in region, or you allowed data movement across regions. Learn more in [Region availability and data movement](#region-availability-and-data-movement).
+- The languages your representatives use are supported. Learn more in [Supported languages for Copilot features](cs-region-availability-service-limits.md#supported-languages-for-copilot-features).
+- Representatives have the Customer Service Representative role, or a custom role that includes the required privileges. Learn more in [Assign roles and privileges](#assign-roles-and-privileges).
 
 ## Region availability and data movement
 
@@ -86,7 +86,7 @@ For all other regions, you must [allow data movement across regions](/power-plat
 
 :::image type="content" source="../media/ppac-enable-gen-ai.png" alt-text="Screenshot of the generative AI features settings in Power Platform admin center.":::
 
-The respond to questions, compose an email, and summarize cases and conversations features are generally available in the North America region only. These features are in preview in the rest of the supported regions. Learn more in [Region availability](cs-region-availability-service-limits.md#region-availability-of-analytics-and-insights).
+The respond to questions, compose an email, and summarize cases and conversations features are generally available in the North America region only. These features are in preview in the rest of the supported regions. Learn more in [Supported regions for Copilot features](cs-region-availability-service-limits.md#supported-regions-for-copilot-features).
 
 ### Understand cross-region data movement
 
@@ -103,7 +103,7 @@ Copilot feature performance depends on the regional availability of Azure OpenAI
 
 ## Supported languages
 
-Learn about supported languages for Copilot in [Language support for AI-based analytics and insights in Customer Service](cs-region-availability-service-limits.md#language-support-for-ai-based-analytics-and-insights-in-customer-service).
+Learn about supported languages for Copilot in [Supported languages for Copilot features](cs-region-availability-service-limits.md#supported-languages-for-copilot-features).
 
 ## Data sharing for Copilot features
 
@@ -172,8 +172,8 @@ Learn more in [Add users to experience profiles](add-profile-default.md).
 1. In Copilot Service admin center, under **Support experience**, select **Productivity**.
 1. For **Copilot settings**, select **Manage**.
 1. Select the checkboxes for the Copilot experiences you want representatives to use:
-   - **Copilot immersive**
-   - **Copilot side pane**
+   - **Copilot immersive (preview)**
+   - **Copilot help pane - Ask a Question**
 1. Save your changes.
 
 ## Enable next best actions with Customer Intent Agent
@@ -194,7 +194,7 @@ To manage how Copilot behaves for your representatives, configure the **Customer
    - **Prompts**
    - **Extend agent**
 
-Learn more about the Customer Support agent and the settings on each tab in [Enable features in Copilot](/dynamics365/contact-center/administer/copilot-enable-help-pane).
+Learn more about the Customer Support agent and the settings on each tab in [Configure Copilot features in the help pane](/dynamics365/contact-center/administer/copilot-enable-help-pane#customer-support-agent).
 
 ## Configure Admin Management agent settings
 
@@ -207,7 +207,7 @@ The **Admin Management** (preview) agent is an optional Copilot agent that gives
    - **User access**
 1. To manage tools and knowledge for this agent, use the links to **Copilot Studio** on the **Overview** tab.
 
-Learn more in [Enable features in Copilot](/dynamics365/contact-center/administer/copilot-enable-help-pane).
+Learn more in [Configure Copilot features in the help pane](/dynamics365/contact-center/administer/copilot-enable-help-pane#configure-the-admin-management-agent-preview).
 
 ## Let representatives translate responses
 
@@ -265,7 +265,7 @@ After you complete setup, verify that Copilot works as expected.
 
 1. In Power Platform admin center, confirm that **Enable AI-powered Copilot features** is selected for your environment.
 1. In Copilot Service admin center, on the **Copilot settings** page, confirm that you're opted in and that the data movement status meets your region's requirements.
-1. Confirm that the Copilot experiences you want (**Copilot immersive**, **Copilot side pane**, or both) are selected.
+1. Confirm that the Copilot experiences you want (**Copilot immersive (preview)**, **Copilot help pane - Ask a Question**, or both) are selected.
 1. Confirm that the representatives you're testing with are assigned to an experience profile that has Copilot features turned on.
 1. Sign in to Copilot Service workspace as a test representative, open a case or conversation, and use a Copilot feature, such as asking a question or summarizing the case.
 1. If next best actions are enabled, sign in to Copilot Service workspace as a test representative, open a case, and confirm that the Copilot pane shows recommended next best actions for the case.
@@ -275,11 +275,11 @@ After you complete setup, verify that Copilot works as expected.
 ## Next steps
 
 [Enable Copilot case and conversation summaries](/dynamics365/contact-center/administer/copilot-enable-summary)  
-[Enable features in Copilot pane](/dynamics365/contact-center/administer/copilot-enable-help-pane)  
+[Configure Copilot features in the help pane](/dynamics365/contact-center/administer/copilot-enable-help-pane)  
 [Configure Copilot features for custom case forms and custom apps](copilot-powerapps-settings.md)  
 
 ## Related information
 
-[Draft a chat response](../use/use-copilot-features.md)  
+[Compare Copilot feature availability](/dynamics365/contact-center/use/copilot-feature-availability)  
 [Responsible AI FAQ for Copilot in Customer Service](../implement/faq-responsible-ai-copilot.md)  
-[FAQ for Copilot in Customer Service](faq-copilot-features.md)
+[FAQ for Copilot features](faq-copilot-features.md)

@@ -1,7 +1,7 @@
 ---
 title: Summary dashboard
 description: Learn about the Summary dashboard insights overview to better understand your organization's customer service experience.
-ms.date: 10/29/2026
+ms.date: 11/30/2026
 ms.update-cycle: 180-days
 ms.topic: concept-article
 author: lalexms
@@ -28,7 +28,7 @@ feedback_product_url: https://experience.dynamics.com/ideas/categories/list/?cat
 
 The Summary dashboard gives you a broad overview of the customer service experience in your organization. Learn how to access the dashboard in [Customer Service dashboards](customer-service-analytics-insights-csh.md#access-the-dashboards).
 
-The summary dashboard includes various charts with graphical views of key performance indicators (KPIs) in Customer Service.
+The Summary dashboard includes various charts with graphical views of key performance indicators (KPIs) in Customer Service.
 
 :::image type="content" source="../media/cs-summary-dashboard.png" alt-text="Screenshot of the Summary dashboard for Customer Service historical analytics.":::
 
@@ -68,7 +68,6 @@ The following table shows the KPIs that appear in the report.
 
 :::image type="content" source="../media/cs-summary-kpi.png" alt-text="Screenshot of the key performance indicators on the Summary dashboard.":::
 
-
 The following metrics appear in the charts.
 
 | Chart    | Description     |
@@ -86,11 +85,10 @@ You can view core case metrics by channel, or compare them with other metrics ov
 
 :::image type="content" source="../media/case-metrics.png" alt-text="Screenshot of case metrics shown by channel and in relation to other metrics and date.":::
 
-### Related information
+## Related information
 
 [Customer Service dashboards](customer-service-analytics-insights-csh.md)  
 [Agent dashboard in historical analytics](agent-dashboard-cs.md)  
 [Manage report bookmarks](manage-bookmarks.md)  
-
 
 [!INCLUDE[footer-include](../../includes/footer-banner.md)]

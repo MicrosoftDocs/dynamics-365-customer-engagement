@@ -1,7 +1,7 @@
 ---
 title: Welcome to Dynamics 365 Customer Service
 description: Learn about Dynamics 365 Customer Service capabilities and find guidance for setup, routing, performance, apps, and extensibility.
-ms.date: 10/29/2026
+ms.date: 11/30/2026
 ms.topic: overview
 author: lalexms
 ms.author: laalexan
@@ -26,19 +26,19 @@ Use the following links to quickly find guidance for common Customer Service tas
 
 | If you want to... | Start here... |
 |---|---|
-| Set up and administer Customer Service | [Copilot Service admin center at a glance](cs-admin-center.md) |
+| Set up and administer Customer Service | [Get started with Copilot Service admin center](cs-admin-center.md) |
 | Configure and manage routing | [Overview of unified routing](../administer/overview-unified-routing.md) |
 | Configure channels | [Overview of channels](../use/channels.md) |
 | Review performance and analytics | [Use and customize analytics and insights](../administer/analytics_overview.md) |
 | Learn about Customer Service apps and experiences | [Customer Service apps and experiences](#customer-service-apps-and-experiences) |
 | Learn about autonomous agents | [Autonomous service agents in Dynamics 365](/dynamics365/contact-center/administer/autonomous-agents-overview) |
-| Extend or integrate Customer Service | [Dynamics 365 Channel Integration Framework](../../channel-integration-framework/channel-integration-framework.md) |
+| Extend or integrate Customer Service | [Dynamics 365 Channel Integration Framework guide](../../channel-integration-framework/channel-integration-framework.md) |
 | Work with Customer Service data programmatically | [Microsoft Dataverse Web API](/power-apps/developer/data-platform/webapi/overview) |
-| Find answers to common routing questions | [Unified routing FAQs](../administer/unified-routing-faqs.md) |
+| Find answers to common routing questions | [FAQ about unified routing](../administer/unified-routing-faqs.md) |
 | Troubleshoot common Customer Service issues | [Troubleshoot issues in Customer Service and FAQ about Customer Service](cs-troubleshooting-faqs.md) |
 | Find help with Customer Service Hub removal | [Customer Service Hub app removal and migration FAQ](../administer/faq-csh-removal.md) |
-| Manage representative presence and availability | [Manage representative presence status and availability](../use/oc-manage-presence-status.md) |
-| Set up Teams chat | [FAQ about Teams chat in Customer Service](../administer/faq-teams-chat.md) |
+| Manage representative presence and availability | [Manage presence in Customer Service](../use/oc-manage-presence-status.md) |
+| Set up Teams chat | [FAQ about setting up Teams chat](../administer/faq-teams-chat.md) |
 
 ## Customer Service capabilities
 
@@ -63,7 +63,7 @@ Use Customer Service to:
 
 The capabilities available in Customer Service depend on the licenses your organization purchased.
 
-Use Copilot Service admin center to manage Customer Service features in one place. You can configure customer support, operations, representative experiences, service terms, service scheduling, and channels. Learn more in [Copilot Service admin center at a glance](cs-admin-center.md).
+Use Copilot Service admin center to manage Customer Service features in one place. You can configure customer support, operations, representative experiences, service terms, service scheduling, and channels. Learn more in [Get started with Copilot Service admin center](cs-admin-center.md).
 
 ## Customer Service apps and experiences
 
@@ -106,24 +106,24 @@ Organizations can create and customize apps to provide experiences tailored to t
 ## Available anywhere, on any device
 
 > [!NOTE]
-> On mobile devices, install the app that's appropriate for your device. Learn how to install the app in [Install Dynamics 365 for phones and tablets](../../mobile-app/install-dynamics-365-for-phones-and-tablets.md).
+> On mobile devices, install the app that's appropriate for your device. Learn more in [Install Dynamics 365 for phones and tablets apps](../../mobile-app/install-dynamics-365-for-phones-and-tablets.md).
 
 On a desktop browser, you can access Customer Service apps and experiences based on your organization's configuration.
 
-:::image type="content" source="../media/csw-default-overview.png" alt-text="Screenshot of the enhanced multisession Copilot Service workspace":::
+:::image type="content" source="../media/csw-default-overview.png" alt-text="Screenshot of the multisession Copilot Service workspace.":::
 
 On a mobile device with Dynamics 365 for phones and tablets installed, the app switcher displays the available app tiles.
 
-![Customer Service app tiles in the mobile app switcher](../media/ChooseAnApp_1.png "Customer Service app tiles in the mobile app switcher")
+![Customer Service app tiles in the mobile app switcher.](../media/ChooseAnApp_1.png "Customer Service app tiles in the mobile app switcher")
 
 > [!NOTE]
-> If you previously installed a portal solution, turn off the **Read-only in mobile** option for the Case table to create a case or use the **Merge cases** command in Customer Service Hub. Learn how in [Enable or disable table options](../../customerengagement/on-premises/customize/edit-entities.md#enable-or-disable-entity-options).
+> If you previously installed a portal solution, turn off the **Read-only in mobile** option for the Case table to create a case or use the **Merge cases** command in Customer Service Hub. Learn more in [Enable or disable table options](../../customerengagement/on-premises/customize/edit-entities.md#enable-or-disable-entity-options).
 
 ## Copilot agents in Customer Service
 
 Copilot in Dynamics 365 Customer Service includes AI-powered agents that extend Microsoft 365 Copilot with customer service-specific capabilities.
 
-These agents use your organization's customer service data—such as cases, customer records, and interactions—to help customer service representatives find information, summarize context, and take actions without leaving their workflow.
+These agents use your organization's customer service data, such as cases, customer records, and interactions, to help customer service representatives find information, summarize context, and take actions without leaving their workflow.
 
 For example, [Service Agent](../use/use-service-agent.md) helps representatives retrieve case details, generate summaries, and perform actions such as updating cases and creating follow-ups directly within Copilot experiences.
 
