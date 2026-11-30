@@ -27,7 +27,7 @@ When you're confident that the agent is ready to work on real prospects, proceed
 
 ## Upload your prospect list
 
-Provide your prospect list to the agent for validation. The list can be a CSV or Excel file with one row per contact and column headers included. The required fields are:
+Provide your prospect list to the agent for validation. The list can be a CSV or Excel file with one row per contact and column headers included. Include the following fields in your prospect list. To direct qualified prospects and escalations to a specific seller, also include the **Assigned Seller** column.
 
 | Field | Description |
 |-------|-------------|
@@ -35,6 +35,10 @@ Provide your prospect list to the agent for validation. The list can be a CSV or
 | Company Name | The organization the prospect works for. |
 | Product | What you're promoting (especially important if you're using the same agent to cover multiple product lines or campaigns). |
 | First name | For personalization. |
+| Assigned Seller | Email address of the seller who should receive the prospect when the agent's qualification or escalation criteria are met. Enter the appropriate seller's email address for each prospect, rather than their name. For example, `seller@contoso.com`. |
+
+> [!NOTE]
+> If you omit the **Assigned Seller** column or leave it blank for a prospect, the agent uses the agent manager as the recipient for handoffs and escalations. Include a seller's email address for each prospect to route follow-up to the intended person.
 
 If there are file issues, the agent tells you what's missing:
 
