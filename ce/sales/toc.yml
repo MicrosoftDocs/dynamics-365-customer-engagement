@@ -274,6 +274,12 @@ items:
             items:
               - name: Set up and configure Sales Research Agent
                 href: configure-sales-research-agent.md
+          - name: AI-powered seller guidance (preview)
+            items:
+              - name: Overview
+                href: seller-guidance-agent.md
+              - name: Set up and configure seller guidance
+                href: configure-seller-guidance-agent.md
           - name: Recommended Actions Agent
             items:
               - name: Overview
@@ -1005,6 +1011,14 @@ items:
                     href: sales-research-agent-business-function-builder-share.md
               - name: FAQs about Sales Research Agent
                 href: faqs-sales-research-agent.md
+          - name: AI-powered seller guidance (preview)
+            items:
+              - name: Overview
+                href: seller-guidance-agent.md
+              - name: Use seller guidance during calls
+                href: use-seller-guidance-agent.md
+              - name: View cue card analytics
+                href: seller-guidance-cue-card-analytics.md
           - name: Recommended Actions Agent
             items:
               - name: Overview
@@ -1870,6 +1884,8 @@ items:
         href: faqs-about-recommended-actions-agent-responsible-ai.md
       - name: Responsible AI FAQ about Sales Research Agent
         href: faqs-about-sales-research-agent.md
+      - name: Responsible AI FAQ about AI-powered seller guidance (preview)
+        href: faqs-seller-guidance-agent.md
       - name: Responsible AI FAQ about chat with Sales data in Microsoft 365 Copilot (preview)
         href: Microsoft-365-Copilot-for-Sales.md
   - name: Resources for other Sales apps
