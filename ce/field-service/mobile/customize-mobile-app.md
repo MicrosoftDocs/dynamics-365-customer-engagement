@@ -1,7 +1,7 @@
 ---
 title: Customize the Field Service mobile app
 description: Learn how to customize the Field Service mobile experience.
-ms.date: 08/27/2026
+ms.date: 11/30/2026
 ms.topic: how-to
 author: JonBaker007
 ms.author: jobaker
@@ -30,6 +30,7 @@ Add custom controls to the mobile app to enhance the user experience. For a brie
 - [Add booking statuses with custom icons](/dynamics365/guidance/resources/field-service-mobile-booking-status)
 - [Add a control for taking notes](/dynamics365/guidance/resources/field-service-mobile-take-notes)
 - [Add a mobile lookup control](/dynamics365/guidance/resources/field-service-mobile-add-lookup)
+- [Configure work order subgrids](/dynamics365/guidance/resources/field-service-mobile-subgrid)
 - [Disable clickthrough on lookup values in forms](/dynamics365/guidance/resources/field-service-mobile-disable-click)
 - [Show more data in lists and subgrids](/dynamics365/guidance/resources/field-service-mobile-expand-grid-control)
 
