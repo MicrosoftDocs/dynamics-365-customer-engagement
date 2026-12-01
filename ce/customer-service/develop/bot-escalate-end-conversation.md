@@ -1,7 +1,7 @@
 ---
 title: Configure Azure agents to escalate and end conversations
 description: Learn how to program agents in Azure to route conversations to representatives and also end conversations in Dynamics 365 Contact Center.
-ms.date: 05/27/2026
+ms.date: 12/01/2026
 ms.update-cycle: 180-days
 ms.topic: reference
 author: neeranelli

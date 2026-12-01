@@ -18,6 +18,8 @@ ai-usage: ai-assisted
 
 Recommended actions is an intelligent capability that shows prioritized actions so sellers focus on the most effective tasks for their records, such as leads and opportunities. This agent evaluates actions from multiple agents and presents them in a single, prioritized experience.
 
+Recommended actions are also available on the Sales agent home page. For more information, see [Use recommended actions in Sales agent](/microsoft-sales-copilot/use-recommended-actions).
+
 ## Key capabilities
 
 - **Intelligent prioritization**: Uses AI and LLM processing to evaluate and prioritize actions. It moves beyond deterministic recommendations and provides contextual insights. This capability helps sellers act on high impact actions and risks faster.

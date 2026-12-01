@@ -6,7 +6,7 @@ ms.author: nenellim
 ms.reviewer: nenellim
 ms.topic: faq
 ms.collection: bap-ai-copilot
-ms.date: 05/01/2026
+ms.date: 12/01/2026
 ms.update-cycle: 180-days
 ms.custom: 
 - bap-template

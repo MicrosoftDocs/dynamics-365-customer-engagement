@@ -16,6 +16,8 @@ ai-usage: ai-assisted
 
 The Recommended Actions Agent uses the risk and action insights from your sales agents and ranks them based on strategic importance, risk criticality, and priority. In this article, you learn how to view action cards, how the agent prioritizes and displays them in the carousel, and how to interact with them to effectively manage and nurture your Contacts, Opportunities, Leads, and Accounts.
 
+Recommended actions are also available on the Sales agent home page. For more information, see [Use recommended actions in Sales agent](/microsoft-sales-copilot/use-recommended-actions).
+
 ## View AI-recommended risk and action cards
 
 The action cards appear in a carousel for contacts, opportunities, leads, and accounts that you and your team own in Dynamics 365 Sales.

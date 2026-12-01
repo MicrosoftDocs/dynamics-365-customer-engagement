@@ -1,7 +1,7 @@
 ---
 title: Integrate an Azure agent
 description: Use this article to understand how to integrate Azure agents in the contact center.
-ms.date: 05/27/2026
+ms.date: 12/01/2026
 ms.update-cycle: 180-days
 author: neeranelli
 ms.author: nenellim
