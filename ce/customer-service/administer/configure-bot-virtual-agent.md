@@ -1,7 +1,7 @@
 ---
 title: Integrate a Copilot agent in Dynamics 365 Contact Center
 description: Use this article to get instructions on how to integrate a Copilot agent in your contact center.
-ms.date: 04/30/2026
+ms.date: 12/01/2026
 ms.update-cycle: 180-days
 ms.topic: how-to
 author: neeranelli

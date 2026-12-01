@@ -1,7 +1,7 @@
 ---
 title: Enable multisession experience and productivity tools in custom apps
 description: Learn how to enable the multisession experience and productivity tools in custom apps.
-ms.date: 10/16/2025
+ms.date: 12/01/2026
 author: neeranelli
 ms.author: nenellim
 ms.reviewer: nenellim

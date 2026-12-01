@@ -1,16 +1,16 @@
 ---
 title: Migrate automatic record creation rules and service-level agreements
 description: Learn how to migrate automatic record creation rules and SLAs from legacy to Unified Interface.
-ms.date: 10/22/2025
+ms.date: 12/01/2026
 ms.topic: upgrade-and-migration-article
-author: neeranelli
-ms.author: nenellim
+author: Soumyasd27
+ms.author: sdas
 search.audienceType:
   - admin
   - migration
 ms.custom: 
   - dyn365-customerservice
-ms.reviewer: nenellim
+ms.reviewer: sdas
 ---
 
 # Migrate automatic record creation rules and service-level agreements
