@@ -30,6 +30,7 @@ Watch the following video to learn how you can use the Sales agent in Microsoft 
 1. Select the Hamburger menu in the top-left corner of the side pane to open the navigation pane.
 1. Under **Agents**, select **Sales**. [Why don't I see the Sales agent?](faqs-sales-agent.md#why-dont-i-see-the-sales-agent)  
    :::image type="content" source="media/sales-agent-pane.png" alt-text="Screenshot of the Sales agent in Microsoft 365 Copilot in the Sales Hub app.":::
+   If you enabled the Recommended Actions agent, the **Home** tab displays the recommended actions for your leads and opportunities. Otherwise, you see the **Chat** interface for the Sales agent.
 1. Start asking questions in natural language to get answers and insights from your sales data. [Why don't I get any responses from the Sales agent?](faqs-sales-agent.md#why-dont-i-get-any-responses-from-the-sales-agent)
 
 You can access the Sales agent in Microsoft 365 Copilot from any Microsoft 365 application, such as Outlook, Teams, or Word, and any Dynamics 365 apps that support Microsoft 365 Copilot. For more information on using the agent, refer to the [Sales agent in Microsoft 365 Copilot documentation](/microsoft-sales-copilot/use-sales-chat?context=/dynamics365/context/sales-context).
