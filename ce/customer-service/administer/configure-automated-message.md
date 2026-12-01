@@ -1,7 +1,7 @@
 ---
 title: Configure automated messages
 description: Learn how to configure automated messages for a channel or channel instance in your contact center and how to test your messages.
-ms.date: 11/12/2026
+ms.date: 11/30/2026
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
@@ -46,7 +46,7 @@ Use the following rules to understand which message is sent:
 
 ## Prerequisites
 
-- The channel and channel instance are configured in a workstream. Learn more in [Channels](../use/channels.md).
+- The channel and channel instance are configured in a workstream. Learn more in [Overview of channels](../use/channels.md).
 - If you plan to use holiday or out-of-operating-hours messages, holidays and operating hours are set up for the live chat, channel, or queue.
 - If you plan to use context variables in messages, the context variables are defined. Learn more in [Manage context variables](manage-context-variables.md).
 
@@ -56,7 +56,6 @@ You can view a list of all representative-facing and customer-facing automated m
 
 1. In the site map of Copilot Service admin center, select **Customer Settings** in **Customer support**. The **Customer settings** page appears.
 1. In the **Automated messages** section, select **Manage**. The **Automated messages** page is displayed.
-
 
    :::image type="content" source="../media/automated-messages-list.png" alt-text="Screenshot of the automated messages page that lists all automated messages.":::
 
@@ -239,11 +238,11 @@ Use the following best practices when you configure automated messages for the v
 
 ## Next steps
 
-[Add a chat widget](add-chat-widget.md)
+[Configure a chat widget](add-chat-widget.md)
 
 ## Related information
 
-[Channels](../use/channels.md)  
+[Overview of channels](../use/channels.md)  
 [Manage context variables](manage-context-variables.md)
 
 [!INCLUDE[footer-include](../../includes/footer-banner.md)]

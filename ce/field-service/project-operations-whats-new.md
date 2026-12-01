@@ -24,7 +24,7 @@ The Dynamics 365 Field Service and Project Operations Integration package versio
 
 - [**View work order financial performance with Cost Summary**](project-operations-integration-cost-summary.md). Cost Summary gives field teams a clearer view of how project-related work is performing by bringing estimated and actual costs, sales, and project task progress together in one place. Teams can quickly compare what was planned with what was actually delivered across products, services, and expenses.
 
-- [**Create work order projects from Project Operations material estimates**](/dynamics365/project-operations/field-service-integration/project-operations-integration-po-work-order). Material estimates created in a project plan automatically create connected work order products on the related Field Service work order.
+- [**Create work order products from Project Operations material estimates**](/dynamics365/project-operations/field-service-integration/project-operations-integration-po-work-order). Material estimates created in a project plan automatically create connected work order products on the related Field Service work order.
 
 - [**Choose whether work order services flow as time or material transactions.**](project-operations-integration-setup.md#configure-work-order-services) A new administrator-level setting controls how work order services contribute to project financials.
 
