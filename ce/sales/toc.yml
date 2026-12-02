@@ -308,6 +308,8 @@ items:
                 href: sales-dev-agent/architecture.md
               - name: Email outreach architecture
                 href: sales-dev-agent/architecture-outreach-email.md
+              - name: Configure spending policy
+                href: sales-dev-agent/spend-policy.md
           - name: Import an agent into a target environment
             href: import-export-agent-solutions.md
           - name: Manage consumption-based billing
