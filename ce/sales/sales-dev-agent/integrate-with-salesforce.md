@@ -1,7 +1,7 @@
 ---
 title: Integrate the Sales Development agent with Salesforce (preview)
 description: Learn how to integrate the Sales Development agent with Salesforce to enhance your sales processes and improve customer engagement.
-ms.date: 10/20/2026
+ms.date: 12/03/2026
 ms.topic: how-to
 author: sbmjais
 ms.author: shjais
@@ -137,3 +137,10 @@ The **Email Opt Out** field on Salesforce Lead and Contact records indicates whe
 
 > [!IMPORTANT]
 > If the agent can't access the **Email Opt Out** field, it might contact the lead during outreach. Ensure the agent has access to the field before you begin outreach. For more information, see [Set field permissions in permission sets and profiles](https://help.salesforce.com/s/articleView?id=platform.users_profiles_field_perms.htm&type=5).
+
+## Related information
+
+- [Create a Sales Development agent instance](create-instance.md)
+- [Onboard the Sales Development agent](onboard-agent.md)
+- [Test the Sales Development agent in chat](test-agent.md)
+- [Launch live outreach with the Sales Development agent](launch-live.md)

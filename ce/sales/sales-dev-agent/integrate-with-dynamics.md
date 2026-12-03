@@ -1,7 +1,7 @@
 ---
 title: Integrate the Sales Development agent with Dynamics 365 (preview)
 description: Learn how to integrate the Sales Development agent with Dynamics 365 Sales to enhance your sales processes and improve customer engagement.
-ms.date: 11/12/2026
+ms.date: 12/03/2026
 ms.topic: how-to
 author: sbmjais
 ms.author: shjais
@@ -115,3 +115,10 @@ After you publish the MCP server to your environment, the Sales Development agen
 > [!NOTE]
 > - Chat with the agent in Teams and tell it to onboard to the CRM. For example, you can say "Onboard to CRM." or "Connect to CRM."
 > - Set the default product recommendation for the agent.
+
+## Related information
+
+- [Create a Sales Development agent instance](create-instance.md)
+- [Onboard the Sales Development agent](onboard-agent.md)
+- [Test the Sales Development agent in chat](test-agent.md)
+- [Launch live outreach with the Sales Development agent](launch-live.md)

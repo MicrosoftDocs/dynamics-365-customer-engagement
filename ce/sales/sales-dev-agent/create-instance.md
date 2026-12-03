@@ -1,7 +1,7 @@
 ---
 title: Create a Sales Development agent instance (preview)
 description: Learn how to create an instance of the Sales Development agent in Microsoft Teams or Microsoft 365 Copilot.
-ms.date: 11/17/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -56,3 +56,9 @@ To resolve this issue:
 3. Remove only the **personal app** entry. Don't delete an existing agent instance.
 4. Return to **Agent templates** and open **Sales Development (Frontier)**.
 5. Select **Create instance** and complete the instance creation process.
+
+## Related information
+
+- [Activate Sales Development agent](activate-agent.md)
+- [Configure spending policies for the Sales Development agent](spend-policy.md)
+- [Onboard the Sales Development agent](onboard-agent.md)

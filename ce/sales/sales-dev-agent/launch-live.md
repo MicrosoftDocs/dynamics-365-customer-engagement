@@ -1,7 +1,7 @@
 ---
 title: Launch live outreach with the Sales Development agent (preview)
 description: Learn how to launch live outreach with the Sales Development agent in Microsoft Teams to automate sales outreach and prospect management.
-ms.date: 11/10/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -85,3 +85,10 @@ Replace `<UPN>` with the user principal name of the agent's mailbox account.
 Sending usually resumes within one hour after unblocking, but it can take up to 24 hours. For required permissions and detailed instructions, see [Remove blocked users from the Restricted entities page](/defender-office-365/outbound-spam-restore-restricted-users).
 
 To reduce the risk of another restriction, review your outreach volume against [Exchange Online sending limits](/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits#sending-limits) and your organization's [outbound spam policies](/defender-office-365/outbound-spam-policies-configure). Increase outreach volume gradually, and keep it within those limits.
+
+## Related information
+
+- [Test the Sales Development agent in chat](test-agent.md)
+- [Configure send time](configure-send-time.md)
+- [Configure spending policies for the Sales Development agent](spend-policy.md)
+- [Get reports from the Sales Development agent](get-reports.md)

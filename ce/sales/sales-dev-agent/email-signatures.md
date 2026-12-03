@@ -1,7 +1,7 @@
 ---
 title: Customize email signatures with images
 description: Learn how to add contact information and a hosted image to your Sales Development agent's email signature, then test how it appears in an email.
-ms.date: 11/11/2026
+ms.date: 12/03/2026
 ms.topic: how-to
 author: sbmjais
 ms.author: shjais
@@ -83,4 +83,5 @@ Check the following conditions:
 ## Related information
 
 - [Onboard the Sales Development agent](onboard-agent.md)
+- [Test the Sales Development agent in chat](test-agent.md)
 - [Sales Development agent overview](sales-development-agent-overview.md)

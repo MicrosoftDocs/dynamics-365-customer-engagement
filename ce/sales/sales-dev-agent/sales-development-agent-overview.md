@@ -1,7 +1,7 @@
 ---
 title: Sales Development agent overview (preview)
 description: Learn how to deploy, onboard, and use the Sales Development agent in Microsoft Teams to automate sales outreach and prospect management.
-ms.date: 11/12/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -181,3 +181,10 @@ The following table outlines current limitations of the Sales Development agent 
 ## Submit feedback
 
 If you have any questions about the product, AI-generated content, or need help configuring your agent, contact us at [salesagentteam@microsoft.com](mailto:salesagentteam@microsoft.com).
+
+## Related information
+
+- [Sales Development agent architecture](architecture.md)
+- [Activate Sales Development agent](activate-agent.md)
+- [Create a Sales Development agent instance](create-instance.md)
+- [Configure spending policies for the Sales Development agent](spend-policy.md)

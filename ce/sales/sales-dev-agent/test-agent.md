@@ -1,7 +1,7 @@
 ---
 title: Test the Sales Development agent in chat (preview)
 description: Learn how to test the Sales Development agent in chat.
-ms.date: 09/25/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -78,3 +78,10 @@ When you type this phrase, the agent prepares for live outreach.
 
 > [!NOTE]
 > The agent doesn't automatically detect when testing is complete. You need to tell it.
+
+## Related information
+
+- [Onboard the Sales Development agent](onboard-agent.md)
+- [Sales Development agent email conversation patterns](email-conversation-patterns.md)
+- [Configure send time](configure-send-time.md)
+- [Launch live outreach with the Sales Development agent](launch-live.md)

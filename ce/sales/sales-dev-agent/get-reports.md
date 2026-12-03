@@ -1,7 +1,7 @@
 ---
 title: Get reports from the Sales Development agent (preview)
 description: Learn how to get reports from the Sales Development agent in Microsoft Teams.
-ms.date: 09/25/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -135,3 +135,9 @@ Supported terminal stages:
 - "Export all escalated leads to CSV"
 
 :::image type="content" source="media/prospect-export-csv.png" alt-text="Screenshot of Sales Development agent providing a CSV export option for terminal-stage prospects":::
+
+## Related information
+
+- [Create a Power BI report for the Sales Development agent](power-bi-report.md)
+- [Launch live outreach with the Sales Development agent](launch-live.md)
+- [Scale the Sales Development agent across teams](scale-agent.md)

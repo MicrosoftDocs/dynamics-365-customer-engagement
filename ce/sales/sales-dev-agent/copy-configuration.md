@@ -1,7 +1,7 @@
 ---
 title: Copy configuration from one Sales Development agent to another (preview)
 description: Learn how to copy configuration from one Sales Development agent to another in Microsoft Teams.
-ms.date: 09/25/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -101,3 +101,10 @@ Configuration export files can contain business-specific details. Treat the file
 - Store and share it according to your organization's data policies.
 - Limit access to only authorized users.
 - Delete local and cloud copies (for example, OneDrive) when the transfer is complete.
+
+## Related information
+
+- [Create a Sales Development agent instance](create-instance.md)
+- [Onboard the Sales Development agent](onboard-agent.md)
+- [Test the Sales Development agent in chat](test-agent.md)
+- [Scale the Sales Development agent across teams](scale-agent.md)

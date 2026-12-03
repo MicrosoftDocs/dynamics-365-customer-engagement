@@ -1,7 +1,7 @@
 ---
 title: Activate Sales Development agent (preview)
 description: Learn how to activate the Sales Development agent in Microsoft 365, which automates outreach and prospect management in Microsoft Teams.
-ms.date: 11/12/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -24,14 +24,7 @@ Before you can use the Sales Development agent, make sure these prerequisites ar
 - Copilot Frontier is enabled in the Microsoft 365 admin center: **Copilot** > **Settings** > **Copilot Frontier**.
 - All users who create agent instances are enabled for Frontier features. As an administrator, you can still control which Frontier agents users can access.
 
-## Enable Agent 365 public preview
-
-> [!NOTE]
-> You must have the Global Administrator role in Microsoft Entra ID to enable the Agent 365 public preview. 
-
-1. In the Microsoft 365 admin center, go to **Agent** > **Overview** > **Try now**.
-1. Purchase the $0 Agent 365 SKU, which includes a license for 25 agent instances. When prompted, select the **Microsoft 365 Frontier for Autopilots** plan.
-1. Go to **Billing** > **Licenses** and verify availability.
+For information about managing Copilot Credit consumption, see [Configure spending policies for the Sales Development agent](spend-policy.md).
 
 ## Activate Sales Development agent
 
@@ -70,3 +63,9 @@ Before you can use the Sales Development agent, make sure these prerequisites ar
 
     > [!NOTE]
     > Provisioning typically takes about 5 minutes, but it can take longer.
+
+## Related information
+
+- [Configure spending policies for the Sales Development agent](spend-policy.md)
+- [Create a Sales Development agent instance](create-instance.md)
+- [Onboard the Sales Development agent](onboard-agent.md)
