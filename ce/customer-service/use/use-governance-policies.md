@@ -7,7 +7,7 @@ ms.reviewer: sdas
 ms.topic: how-to 
 ms.collection: bap-ai-copilot
 ms.update-cycle: 180-days
-ms.date: 11/02/2026
+ms.date: 12/02/2026
 ms.custom: bap-template
 ---
 
@@ -34,7 +34,7 @@ Quality Evaluation Agent powers the governance capabilities. Learn more in [Over
 
 1. In Copilot Service workspace, go to **Service** > **Governance**. The **Governance** page appears.
 1. Select **New policy** or select any of the default system policies, such as **Email Template Adherence**, **Groundedness**, or **Profanity**.
-1. If you select a system policy, you can edit the given conditions, save, and publish the policy to reactivate the policy. Select **Unpublish**, if you need to retain it in a draft state after editing the policy.
+1. If you select a system policy, you can edit the given conditions, save, and publish the policy to reactivate the policy. Select **Unpublish** if you need to retain it in a draft state after editing the policy.
 1. If you select **New policy**, then on the **Add a policy** dialog, configure the following settings:
     1. In the **Details** section:
         - **Policy name**: Enter a name for your policy.
@@ -46,7 +46,7 @@ Quality Evaluation Agent powers the governance capabilities. Learn more in [Over
             - **Flag noncompliant content**:  Silently records policy violations for auditing purposes. No warning is displayed.
             - **Warn noncompliant content**: Displays a warning when policy violations are detected, but allows the email to be sent. You can review and update the email or proceed with sending the email despite the identified violations.
             - **Block noncompliant content**: Prevents the email from being sent until the policy violations are resolved.
-        - **Attached files**: Select the checkbox if you want to evaluate file attachments in addition to the email body. The system evaluates only text-based content; it ignores image content in attachments. Supported file formats are .docx, .pdf, and .txt.
+        - **Attached files**: Select the checkbox if you want to evaluate file attachments in addition to the email body. When you select this checkbox, the system evaluates each attachment individually and determines the policy outcome from the combined evaluation results. If you select **Block noncompliant content** and any attachment violates a policy, the system blocks the entire email from being sent. Evaluation applies only to plain-text content that can be extracted from supported file formats (.docx, .pdf, and .txt). It doesn't analyze embedded or other non-text content, such as images within documents.
     1. In the **Policy strictness** section, select from the following options:
         - **Low**: Applies minimal enforcement and might allow a greater number of potential violations to pass without being flagged.
         - **Medium**: Default setting. Applies a balanced level of enforcement.
@@ -97,7 +97,7 @@ You can view the results on the **Simulation result** tab. You can **View** or *
 
 ## View detection log
 
-View logs on the **Policy flags/blocks log** tab on the **Governance** page. You can delete or refresh the logs as needed.
+View logs on the **Policy flags/blocks log** tab on the **Governance** page. For attachment violations, the log shows which attachment triggered the violation and why. Users receive feedback when an email is blocked because of an attachment violation. You can delete or refresh the logs as needed.
 
 ## Add governance to the site map in a custom Customer Service workspace app
 
@@ -125,7 +125,7 @@ To manually add the Governance entry, follow these steps:
     - Table: `msdyn_guardrail_rule`
     - Permission: **Write**
 1. Save and publish changes.
-1. Perform a hard refresh to see the new site map entry appear.
+1. Perform a hard refresh to display the new site map entry.
 
 ## Related information
 
