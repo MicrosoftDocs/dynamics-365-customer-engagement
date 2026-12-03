@@ -1,7 +1,7 @@
 ---
 title: Schedule a booking (preview)
 description: Book a Dynamics 365 Field Service work order into a selected technician time slot, with availability rechecked before the booking is created.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.service: dynamics-365-field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Book a work order after choosing an available resource and time. Use a suggested slot or state the exact resource, day, arrival time, and end time you need.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

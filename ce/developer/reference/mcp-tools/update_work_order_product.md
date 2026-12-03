@@ -1,7 +1,7 @@
 ---
 title: Update a work order product (preview)
 description: Mark a Field Service work order product line used, record quantity used and quantity to bill, or edit other product line fields in chat.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: mcp-enabled-namespaces=field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Record parts used and quantities to bill on an existing work order product line, or change line details such as its warehouse or unit price.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

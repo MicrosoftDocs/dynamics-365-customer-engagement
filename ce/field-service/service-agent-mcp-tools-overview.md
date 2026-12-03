@@ -1,7 +1,7 @@
 ---
 title: How MCP tools support Field Service scenarios (preview)
 description: Understand how Model Context Protocol tools connect Service Agent to Field Service data and actions across the technician job lifecycle.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: concept-article
 author: jasonccohen
 ms.author: jacoh
@@ -18,9 +18,9 @@ Service Agent uses Model Context Protocol (MCP) tools to retrieve Field Service 
 
 Administrators and developers can use these tools as building blocks for conversational workflows. For an introduction for technicians, dispatchers, and service managers, see [Field Service capabilities in Service Agent](service-agent-overview.md).
 
-[!INCLUDE [public-preview-note](../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](includes/service-agent-preview-note.md)]
 
-Field Service capabilities require [public preview enrollment](service-agent-preview.md), separately from the availability of other Service Agent or MCP offerings.
+Field Service capabilities require [public preview enrollment](service-agent-preview.md), separately from the availability of other Service Agent or MCP offerings. After Microsoft confirms environment enablement, [complete customer setup](set-up-service-agent.md) before first use.
 
 ## How tools work
 
@@ -68,6 +68,7 @@ Only offer tools that are available and authorized in the connected environment.
 ## Related information
 
 - [Field Service capabilities in Service Agent](service-agent-overview.md).
+- [Set up Service Agent for Field Service](set-up-service-agent.md).
 - [Overview of Dynamics 365 Customer Service MCP tools](../customer-service/develop/mcp-tools-overview.md).
 - [Data residency for agent capabilities in Dynamics 365](../developer/agent-capabilities-data-residency.md).
 

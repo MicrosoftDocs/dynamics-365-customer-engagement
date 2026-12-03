@@ -1,7 +1,7 @@
 ---
 title: List customer work orders (preview)
 description: Retrieve a customer account's past Dynamics 365 Field Service work orders, with their incidents, products, services, and service tasks, in chat.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: mcp-enabled-namespaces=field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Review a customer's past jobs before a visit or follow-up. See the work performed, parts recorded, and resolutions across the account's work orders.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

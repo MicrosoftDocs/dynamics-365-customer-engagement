@@ -1,7 +1,7 @@
 ---
 title: Configure Service Agent for Field Service (preview)
 description: Configure supported layouts, tool visibility, and extensions for Field Service capabilities in Service Agent.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: how-to
 ms.service: dynamics-365-field-service
 author: jasonccohen
@@ -19,13 +19,15 @@ Administrators and makers can configure Service Agent for Field Service by chang
 
 These settings apply to Service Agent. They don't change the Field Service application, schedule board, or mobile application.
 
-[!INCLUDE [public-preview-note](../includes/public-preview-note.md)]
+To install the Service app, configure Copilot, and assign users after preview enablement, first complete [Set up Service Agent for Field Service](set-up-service-agent.md). The configuration below is for optional layout, tool-visibility, and extension changes, not initial user access.
+
+[!INCLUDE [service-agent-preview-note](includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 
 Ask your environment administrator to confirm the following:
 
-- Field Service capabilities are enabled in the target environment. See [Request public preview access](service-agent-preview.md).
+- Field Service capabilities are enabled and [customer setup is complete](set-up-service-agent.md) in the target environment.
 - Maker configuration is available in Service Agent for that environment.
 - Your security roles include the **Service Agent Maker Customize** privilege (`prvmsdyn_ServiceAgentMakerCustomize`). A Field Service or Environment Maker role alone doesn't establish this access.
 - You have permission to read the business records you want to preview. Maker access doesn't grant access to work orders or bookings.
@@ -155,6 +157,7 @@ Exiting configuration mode doesn't undo saved changes. To roll back, remove the 
 
 ## Related information
 
+- [Set up Service Agent for Field Service](set-up-service-agent.md).
 - [Field Service capabilities in Service Agent](service-agent-overview.md).
 - [How MCP tools support Field Service scenarios](service-agent-mcp-tools-overview.md).
 

@@ -1,7 +1,7 @@
 ---
 title: Update a work order service task (preview)
 description: Update the progress, status, inspection result, or other fields of one service task on a Field Service work order.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.service: dynamics-365-field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Update one step on a work order's checklist. Record progress, completion, an inspection result, or another task detail directly in chat.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

@@ -1,7 +1,7 @@
 ---
 title: Update a booking status (preview)
 description: Apply a booking status you confirmed for a Field Service booking, such as traveling, in progress, on break, completed, or canceled.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: mcp-enabled-namespaces=field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Apply the booking status you've reviewed and confirmed. Keep the visit's progress current as you travel, work, take a break, or finish the visit.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 
