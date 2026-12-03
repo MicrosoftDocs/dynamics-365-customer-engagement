@@ -1,7 +1,7 @@
 ---
 title: Outreach email architecture
 description: This document describes the architecture of the Sales Development agent for outreach email generation and delivery.
-ms.date: 08/19/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -114,4 +114,11 @@ Sales Development agent is designed to operate with human oversight. The followi
 - **Behavior changes**: Any agent-proposed update to guidelines or playbooks requires explicit manager approval before it takes effect. The agent never changes its own configuration silently.
 - **Hot leads and escalation handoff**: When a prospect is identified as a hot lead or requires escalation, the agent notifies the hiring manager or assigned seller and loops them into the email thread. The agent doesn't continue autonomous engagement on escalated threads.
 - **Pause and stop controls**: The hiring manager can instruct the agent to immediately pause or stop all active outreach. Once a halt is confirmed, no additional emails are sent.
+
+## Related information
+
+- [Sales Development agent architecture](architecture.md)
+- [Onboard the Sales Development agent](onboard-agent.md)
+- [Sales Development agent email conversation patterns](email-conversation-patterns.md)
+- [Launch live outreach with the Sales Development agent](launch-live.md)
 

@@ -1,7 +1,7 @@
 ---
 title: Sales Development agent email conversation patterns (preview)
 description: Learn about the email conversation patterns of the Sales Development agent.
-ms.date: 08/21/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -66,3 +66,9 @@ Two practical limitations follow from that design:
 - **Finality after handoff and escalation**: Once the Sales Development agent hands off to a seller, it exits the thread. Later replies in that thread are handled by the seller, and the Sales Development agent doesn't re-enter the conversation.
 
 These boundaries keep ownership clear after qualification while preserving rapid response behavior during automated engagement.
+
+## Related information
+
+- [Outreach email architecture](architecture-outreach-email.md)
+- [Onboard the Sales Development agent](onboard-agent.md)
+- [Test the Sales Development agent in chat](test-agent.md)

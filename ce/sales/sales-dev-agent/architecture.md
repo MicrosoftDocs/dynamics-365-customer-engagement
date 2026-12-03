@@ -1,7 +1,7 @@
 ---
 title: Sales Development agent architecture
 description: This document describes the architecture of the Sales Development agent.
-ms.date: 08/19/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -174,4 +174,10 @@ Sales Development agent doesn't bypass enterprise controls to access external da
 - Activity is logged and auditable.
 
 This approach supports interoperability while preserving security and compliance requirements.
+
+## Related information
+
+- [Sales Development agent overview](sales-development-agent-overview.md)
+- [Outreach email architecture](architecture-outreach-email.md)
+- [Activate Sales Development agent](activate-agent.md)
 

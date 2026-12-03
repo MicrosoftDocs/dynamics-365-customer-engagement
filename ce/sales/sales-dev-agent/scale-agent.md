@@ -1,7 +1,7 @@
 ---
 title: Scale the Sales Development agent across teams (preview)
 description: Learn how to scale the Sales Development agent across teams in Microsoft Teams to enhance sales outreach and collaboration.
-ms.date: 09/25/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -32,4 +32,11 @@ Management capabilities:
 - **Handle unsubscribes**: Automatically records opt-outs and ensures no further contact.
 
 When an outreach wave is completed, you get a summary message with the full status breakdown (sent, pending response, and unsubscribed).
+
+## Related information
+
+- [Copy configuration from one Sales Development agent to another](copy-configuration.md)
+- [Use the Sales Development agent with multiple users](multi-users.md)
+- [Configure spending policies for the Sales Development agent](spend-policy.md)
+- [Get reports from the Sales Development agent](get-reports.md)
 

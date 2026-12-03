@@ -1,7 +1,7 @@
 ---
 title: Sales Development agent spending policies (preview)
 description: Configure spending policies for the Sales Development agent. Learn how Copilot Credit limits apply and what happens when credits run out.
-ms.date: 12/01/2026
+ms.date: 12/03/2026
 ms.topic: how-to
 author: sbmjais
 ms.author: shjais
@@ -12,9 +12,7 @@ ai-usage: ai-assisted
 
 [!INCLUDE [preview-banner](~/../shared-content/shared/preview-includes/preview-banner.md)]
 
-Use spending policies in the Microsoft 365 admin center to manage Copilot Credit consumption for the Sales Development agent. Administrators configure policy coverage and limits. Agent managers monitor credit availability and contact their billing administrator when they need more credits.
-
-Beginning December 3, 2026, the Sales Development agent consumes Copilot Credits for billable activities as part of its paid public preview.
+The Sales Development agent consumes Copilot Credits for billable activities during its paid public preview. Use spending policies in the Microsoft 365 admin center to manage this consumption. Administrators configure policy coverage and limits. Agent managers monitor credit availability and contact their billing administrator when they need more credits.
 
 [!INCLUDE [preview-note](~/../shared-content/shared/preview-includes/preview-note-d365.md)]
 
@@ -93,3 +91,10 @@ For unexpected consumption, billing disputes, or adjustment requests:
 - Contact your Microsoft account representative.
 - Review your licensing details in the Microsoft 365 admin center.
 - Check your Microsoft agreement for applicable billing terms.
+
+## Related information
+
+- [Activate Sales Development agent](activate-agent.md)
+- [Create a Sales Development agent instance](create-instance.md)
+- [Launch live outreach with the Sales Development agent](launch-live.md)
+- [Scale the Sales Development agent across teams](scale-agent.md)

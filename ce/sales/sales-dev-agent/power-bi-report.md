@@ -1,7 +1,7 @@
 ---
 title: Create a Power BI report for the Sales Development agent
 description: Learn how to connect Power BI Desktop to Sales Development agent reporting data and create a custom report.
-ms.date: 11/06/2026
+ms.date: 12/03/2026
 ms.topic: how-to
 author: sbmjais
 ms.author: shjais
@@ -322,3 +322,9 @@ When you contact your administrator, provide:
 - The agent name.
 
 Don't include access tokens, passwords, or exported prospect data.
+
+## Related information
+
+- [Get reports from the Sales Development agent](get-reports.md)
+- [Launch live outreach with the Sales Development agent](launch-live.md)
+- [Scale the Sales Development agent across teams](scale-agent.md)

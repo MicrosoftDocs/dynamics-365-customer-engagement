@@ -1,7 +1,7 @@
 ---
 title: Configure send time for the Sales Development agent (preview)
 description: Learn how to configure the send time for the Sales Development agent in Microsoft Teams to optimize sales outreach.
-ms.date: 08/21/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -59,4 +59,10 @@ Keep the following cadence behaviors in mind:
 - **Cancel behavior**: Cancelling a campaign stops future pending emails, but it doesn't stop the agent from replying to prospect responses already received.
 
 - **Campaign expiry**: By default, all engagements in a campaign expire seven days after the last scheduled email sends. After expiry, the agent no longer processes incoming prospect replies for that campaign.
+
+## Related information
+
+- [Onboard the Sales Development agent](onboard-agent.md)
+- [Test the Sales Development agent in chat](test-agent.md)
+- [Launch live outreach with the Sales Development agent](launch-live.md)
 

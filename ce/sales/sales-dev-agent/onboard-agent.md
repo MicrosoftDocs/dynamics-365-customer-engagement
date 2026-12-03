@@ -1,7 +1,7 @@
 ---
 title: Onboard the Sales Development agent (preview)
 description: Learn how to onboard the Sales Development agent and configure it for your organization.
-ms.date: 11/11/2026
+ms.date: 12/03/2026
 ms.topic: overview
 author: sbmjais
 ms.author: shjais
@@ -99,3 +99,10 @@ To customize the email signature, see [Customize email signatures with images](e
 
 > [!IMPORTANT]
 > Complete the steps in the order described in this article. Type *default* at every step to demonstrate and customize later during coaching.
+
+## Related information
+
+- [Customize email signatures with images](email-signatures.md)
+- [Configure send time](configure-send-time.md)
+- [Copy configuration from one Sales Development agent to another](copy-configuration.md)
+- [Test the Sales Development agent in chat](test-agent.md)

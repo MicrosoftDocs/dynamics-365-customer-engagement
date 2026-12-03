@@ -1,7 +1,7 @@
 ---
 title: Use the Sales Development agent with multiple users (preview)
 description: Learn how managers and supervisors can collaborate with the Sales Development agent in Microsoft Teams.
-ms.date: 09/17/2026
+ms.date: 12/03/2026
 ms.topic: how-to
 author: sbmjais
 ms.author: shjais
@@ -108,4 +108,10 @@ For more reliable responses:
 | A supervisor can't grant access to someone else. | This behavior is expected. Only the manager can grant, revoke, or review supervisor access. |
 | The manager didn't receive an access card. | Open a private one-to-one chat with the agent. If that chat was recently active, wait for the session to end. Cards for multiple people arrive one at a time. The card capability might also be disabled for your tenant. You can grant access directly without waiting for a card. |
 | The agent doesn't respond after access is granted. | Send a new message that @mentions the agent or reply to one of its messages. |
+
+## Related information
+
+- [Create a Sales Development agent instance](create-instance.md)
+- [Get reports from the Sales Development agent](get-reports.md)
+- [Scale the Sales Development agent across teams](scale-agent.md)
 
