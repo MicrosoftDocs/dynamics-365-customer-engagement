@@ -1,7 +1,7 @@
 ---
 title: Prepare a field observation note (preview)
 description: Prepare a proofread Field Service note for a Dynamics 365 record, review and edit it with one optional attachment, and save it only when you select Save.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: mcp-enabled-namespaces=field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Prepare an onsite observation, then review it before saving it to a work order, booking, or another record that supports notes.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

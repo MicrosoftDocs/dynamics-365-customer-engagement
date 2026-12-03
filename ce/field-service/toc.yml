@@ -157,6 +157,8 @@ items:
               href: service-agent-overview.md
             - name: Request public preview access
               href: service-agent-preview.md
+            - name: Set up after environment enablement
+              href: set-up-service-agent.md
             - name: How MCP tools support Field Service
               href: service-agent-mcp-tools-overview.md
             - name: Configure Service Agent capabilities

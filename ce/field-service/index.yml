@@ -10,7 +10,7 @@ metadata:
   ms.topic: hub-page
   author: puneet-singh1
   ms.author: puneetsingh
-  ms.date: 11/19/2026
+  ms.date: 12/02/2026
   ms.custom: bap-template
   hide_bc: true
 
@@ -143,6 +143,8 @@ additionalContent:
         text: Understand Field Service capabilities
       - url: service-agent-preview.md
         text: Request public preview access
+      - url: set-up-service-agent.md
+        text: Complete setup after environment enablement
       - url: service-agent-mcp-tools-overview.md
         text: Explore Field Service MCP tools
       - url: configure-service-agent.md

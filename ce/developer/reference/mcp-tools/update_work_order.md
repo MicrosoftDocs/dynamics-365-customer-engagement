@@ -1,7 +1,7 @@
 ---
 title: Update a work order (preview)
 description: Update Field Service work order details, custom fields, status, or substatus directly in chat.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: mcp-enabled-namespaces=field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Change details, custom fields, or status on an existing work order in chat. Use the field labels your organization shows in Dynamics 365.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

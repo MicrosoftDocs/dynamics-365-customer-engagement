@@ -1,7 +1,7 @@
 ---
 title: Plan your work day (preview)
 description: Get a Dynamics 365 Field Service resource's bookings for one day or up to 14 days, including active, upcoming, and completed jobs and the recommended next job.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: mcp-enabled-namespaces=field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 See your schedule and recommended next job at the start of the day or between visits. Plan today, another day, or a range of up to 14 days.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

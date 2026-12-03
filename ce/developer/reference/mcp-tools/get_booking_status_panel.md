@@ -1,7 +1,7 @@
 ---
 title: Choose a booking status (preview)
 description: Find a Dynamics 365 Field Service booking and propose a new status such as traveling, in progress, on break, or completed, then confirm it from chat.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.service: dynamics-365-field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Choose a status when you start travel, arrive on site, take a break, finish a job, or cancel a visit. Review the booking and proposed status before applying the change.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

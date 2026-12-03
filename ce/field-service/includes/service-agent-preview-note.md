@@ -1,0 +1,2 @@
+> [!IMPORTANT]
+> This feature is in preview, and available functionality can change. Test your scenarios in a sandbox or representative test environment, including permissions, customizations, integrations, and record updates, before broader deployment. Start with a small group, review the results, and expand gradually under your organization's approval process. Applicable preview terms and support arrangements still apply.

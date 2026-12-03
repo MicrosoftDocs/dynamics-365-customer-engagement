@@ -1,7 +1,7 @@
 ---
 title: Capture work progress (preview)
 description: Describe completed work and review a plan of Dynamics 365 Field Service updates before applying changes to job records.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.service: dynamics-365-field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Describe your work on a job in one message, then review the proposed updates together. Use a work progress plan during a visit or when you're ready to finish the job.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

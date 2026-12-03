@@ -1,7 +1,7 @@
 ---
 title: Investigate work history (preview)
 description: Review earlier Dynamics 365 Field Service work on an asset or site, recurring issues, and recorded resolutions.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.service: dynamics-365-field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Review earlier work on an asset or site to see when it was serviced, whether a problem happened before, and which resolutions were recorded.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

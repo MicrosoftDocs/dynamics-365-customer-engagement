@@ -1,7 +1,7 @@
 ---
 title: Apply work progress (preview)
 description: Apply the Dynamics 365 Field Service changes a technician reviewed and confirmed in a captured work progress plan.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.service: dynamics-365-field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Save the job updates you've reviewed together in a work progress plan. Apply only the changes you want to keep, then check the result of each one.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

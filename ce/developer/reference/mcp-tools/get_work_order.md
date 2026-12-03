@@ -1,7 +1,7 @@
 ---
 title: View a work order (preview)
 description: Open one Dynamics 365 Field Service work order as a card with its status, customer, booking time, and maker-configured form.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: mcp-enabled-namespaces=field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Open a work order in chat to check the job details, current status, customer, and booking time before your visit or next action.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

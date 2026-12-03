@@ -1,7 +1,7 @@
 ---
 title: List work order service tasks (preview)
 description: View the service tasks on a Dynamics 365 Field Service work order in an interactive grid, and mark tasks complete or edit them directly in chat.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: mcp-enabled-namespaces=field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Review the checklist for a job and see what's finished. Update task progress from the list without opening the work order.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

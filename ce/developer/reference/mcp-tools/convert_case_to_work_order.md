@@ -1,7 +1,7 @@
 ---
 title: Convert a case to a work order (preview)
 description: Create an Unscheduled Dynamics 365 Field Service work order from a Customer Service case after you review and confirm its values.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.service: dynamics-365-field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Create a Field Service work order from a Customer Service case after you review its proposed values. Use this step when the case needs an onsite service job.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

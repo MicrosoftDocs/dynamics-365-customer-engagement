@@ -1,7 +1,7 @@
 ---
 title: Prepare a work order from a case (preview)
 description: Review a proposed Dynamics 365 Field Service work order built from a Customer Service case before anything is created.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.service: dynamics-365-field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Review a proposed Field Service work order built from a Customer Service case. Check the customer, issue, and service details before you decide to create it.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 

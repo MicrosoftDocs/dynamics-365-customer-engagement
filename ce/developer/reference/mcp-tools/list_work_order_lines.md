@@ -1,7 +1,7 @@
 ---
 title: List work order products and services (preview)
 description: View the product and service lines on a Dynamics 365 Field Service work order in grids, and record product quantities or mark parts used.
-ms.date: 11/23/2026
+ms.date: 12/02/2026
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: mcp-enabled-namespaces=field-service
@@ -19,7 +19,7 @@ ms.reviewer: puneetsingh
 
 Review the parts, materials, and labor on a work order. Check what's estimated or used, then record product usage or quantity changes from the list when needed.
 
-[!INCLUDE [public-preview-note](../../../includes/public-preview-note.md)]
+[!INCLUDE [service-agent-preview-note](../../../field-service/includes/service-agent-preview-note.md)]
 
 ## Prerequisites
 
