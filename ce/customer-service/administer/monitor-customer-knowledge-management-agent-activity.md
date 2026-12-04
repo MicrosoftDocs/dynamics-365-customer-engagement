@@ -1,11 +1,11 @@
 ---
 title: View the Customer Knowledge Management Agent dashboard
-description: The Customer Knowledge Management Agent dashboard shows how each record is processed. Filter by outcome, review generated articles, and export data for audits.
+description: The Customer Knowledge Management Agent dashboard shows how the agent processes each record. Filter by outcome, review generated articles, and export data for audits.
 author: Soumyasd27
 ms.author: sdas
 ms.reviewer: Soumyasd27
 ms.topic: how-to
-ms.date: 11/27/2026
+ms.date: 12/03/2026
 ms.custom: bap-template
 ---
 
@@ -21,11 +21,11 @@ Use the Customer Knowledge Management Agent dashboard to track every record that
 
 ## View the dashboard
 
-1. In Copilot Service admin center, go to **Support experience**> **Knowledge**.
+1. In Copilot Service admin center, go to **Support experience** > **Knowledge**.
 1. Select **Manage** for **Customer Knowledge Management Agent**. The **Customer Knowledge Management Agent** page appears.
-1. In the **Knowledge Automation Plan** section of the **Customer Knowledge Management Agent** page, select an active plan  to monitor the Customer Knowledge Management Agent activity for the specific plan.
+1. In the **Knowledge Automation Plan** section of the **Customer Knowledge Management Agent** page, select an active plan to monitor agent's activity for the specific plan.
 
-    You see specific plan details such as **Knowledge Coverage Impact**, **Articles Summary**, and **Processed records**.
+    The plan details appear, including **Knowledge Coverage Impact**, **Articles Summary**, and **Processed records**.
 
 ## Dashboard details
 
@@ -39,7 +39,7 @@ The **Processed records** grid lists each record that the agent processed. By de
 |---|---|
 | **Plan name** | The plan that processed the record. Select the plan name to open the plan.|
 | **Record processed** | The source record that the agent analyzed, such as a case. |
-| **Outcome** | The result of processing the record. Learn more in Processing outcomes. |
+| **Outcome** | The result of processing the record. Learn more in [Outcome values](#outcome-values). |
 | **Knowledge Article Title** | The title of the article that the agent created or updated, or the existing article that already covers the content. |
 | **Processed On** | The date and time when the agent processed the record. |
 
@@ -49,26 +49,26 @@ The dashboard displays one of the following outcomes for each processed record.
 
 | Outcome | Description |
 |---|---|
-| **Already covered** | The information in the record is already represented in an existing knowledge article. No action is taken.|
-| **Article created** | No existing knowledge article matched. The system created a new article and linked it to the source record.|
-| **Article updated** | The system found an existing knowledge article with related content. It added new information to the article to keep it current. |
-| **Not relevant**| The content didn't contain knowledge valuable for reuse. The system didn't create or update a knowledge article.|
-| **Quality check rejected**|The generated content failed one or more quality validation checks. The system didn't publish the content to avoid inaccurate or incomplete knowledge. |
-| **Processing error**| An unexpected system or processing issue occurred during execution. The system couldn't complete the request and it might require a retry.|
+| **Already covered** | No article was created or updated because relevant knowledge already exists. This status also appears when article updates are turned off or when the existing content is stored in an external source.|
+| **Article created** | A new knowledge article is created from the source record. The article might still get rejected in quality check and not be saved. |
+| **Article updated** | An existing knowledge article is updated with information from the source record. |
+| **Not relevant** | The source record doesn't meet the plan's eligibility filters. |
+| **Quality check rejected** | The content didn't meet the requirements to create or update an article. For example, the record doesn't have enough information, doesn't include a useful response, or contains inappropriate content. |
+| **Processing error** | Processing didn't complete because of a technical error. |
 
 ### Filter and search records
 
-Use the available controls to narrow down dashboard results:
+Use the available controls to narrow dashboard results:
 
 - **All plans**: View records processed by a specific plan or across all plans.
 - **All records**: Filter records by record type.
-- **All outcomes**: Display records with a specific processing result.
+- **All outcomes**: Display records with a specific outcome.
 - **Search**: Search for records, plans, or knowledge articles.
 - **Sort**: Sort results by any column, such as processing date.
 
 ### Review article activity
 
-Select a knowledge article title in the grid to open and review the corresponding article. Use this information to:
+Select a knowledge article title in the grid to open and review the corresponding article. Review the article to:
 
 - Verify newly generated content.
 - Review updates applied to existing articles.
