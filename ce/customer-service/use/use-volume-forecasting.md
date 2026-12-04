@@ -1,7 +1,7 @@
 ---
 title: Forecast case and conversation volumes, and service representatives for conversations
 description: Learn how to use forecast reports to predict service representative, case, and conversation volumes in Dynamics 365 Customer Service.
-ms.date: 06/30/2026
+ms.date: 12/04/2026
 ms.update-cycle: 180-days
 ms.topic: how-to
 author: lalexms
@@ -36,7 +36,7 @@ This article describes how to navigate the forecast reports in Customer Service 
 
 ## Overview
 
-Customer service supervisors need to to ensure that they have an adequate number of customer service representatives (service representatives or representatives) available to serve their customers. Overcapacity results in higher costs, while under capacity results in longer customer wait time, which negatively affects customer satisfaction.
+Customer service supervisors need to ensure that they have an adequate number of customer service representatives (service representatives or representatives) available to serve their customers. Overcapacity results in higher costs, while under capacity results in longer customer wait time, which negatively affects customer satisfaction.
 
 As a supervisor, you can use the forecast reports to help plan the right level of staffing for your business that's based on the predicted volume of cases and conversations, along with the predicted service representative demand for conversations.
 

@@ -1,7 +1,7 @@
 ---
 title: Monitor real-time customer sentiment 
 description: Learn how to monitor real-time customer sentiment and analyze customer satisfaction levels in Dynamics 365 Customer Service.
-ms.date: 07/31/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -48,9 +48,6 @@ The following sentiment icons are displayed on the communication panel.
 
 If profanity is detected in English, the sentiment is displayed as **Negative** or **Very negative**.
 
-> [!div class="nextstepaction"]
-> [Next topic: Manage presence status](oc-manage-presence-status.md)
-
 ## Monitor sentiment in multiple languages
 
 Multi-language sentiment displays sentiment scores on some non-English conversations.
@@ -59,12 +56,11 @@ Multi-language sentiment displays sentiment scores on some non-English conversat
 >
 > Multi-language sentiment is available only if the administrator enables it for you.
 
-To learn more, see [multi-language sentiment](../administer/enable-sentiment-analysis.md).  
+Learn more in [multi-language sentiment](../administer/enable-sentiment-analysis.md).  
 
 ## Videos
 
-[Real-time sentiment analysis in Omnichannel for Customer Service](https://go.microsoft.com/fwlink/p/?linkid=2114615)  
-To view more videos on Omnichannel for Customer Service, see [Videos](videos.md).  
+[Real-time sentiment analysis in Omnichannel for Customer Service](https://go.microsoft.com/fwlink/p/?linkid=2114615)
 
 ### Related information
 

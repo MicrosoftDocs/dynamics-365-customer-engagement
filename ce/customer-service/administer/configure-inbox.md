@@ -1,7 +1,7 @@
 ---
 title: Configure the inbox
 description: Learn how to enable the inbox, use the preconfigured views, and create custom inbox views, sorting, and cards for customer service representatives in Copilot Service admin center.
-ms.date: 11/30/2026
+ms.date: 12/04/2026
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
@@ -36,7 +36,6 @@ The following asynchronous channels are available in the conversation inbox:
 - Text message (SMS)
 - Persistent chat
 - Facebook
-- WeChat
 - LINE
 - WhatsApp
 - Teams

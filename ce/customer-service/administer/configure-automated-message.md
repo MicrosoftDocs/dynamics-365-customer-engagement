@@ -1,7 +1,7 @@
 ---
 title: Configure automated messages
 description: Learn how to configure automated messages for a channel or channel instance in your contact center and how to test your messages.
-ms.date: 11/30/2026
+ms.date: 12/04/2026
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
@@ -124,7 +124,7 @@ Customize a message at the channel instance level to apply the change to one ins
 
 ### Add a wait time notification for the Messaging API channel
 
-For a Messaging API channel instance, you can notify customers of their position in the queue while they wait.
+For a [Messaging API channel](/dynamics365/contact-center/extend/configure-custom-messaging-channel) instance, you can notify customers of their position in the queue while they wait.
 
 1. Follow steps 1 through 3 in [Add custom automated messages](#add-custom-automated-messages), and select the **Estimate Wait Time Notification** trigger.
 1. Complete the following options:

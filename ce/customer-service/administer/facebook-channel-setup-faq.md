@@ -1,7 +1,7 @@
 ---
 title: FAQ about Facebook channel setup
 description: Review frequently asked questions (FAQ) about Facebook channel configuration in Dynamics 365 Contact Center.
-ms.date: 05/28/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -17,7 +17,7 @@ This article provides answers to frequently asked questions (FAQs) about configu
 
 ## Why aren't representatives able to receive messages that are sent from Facebook? 
 
-If customer service representatives who use Dynamics 365 Contact Center aren't receiving Facebook messages, it's likely because their customers lack the necessary roles or permissions. The assignment of roles or permissions might vary slightly, depending on whether the Facebook app is in production or development mode. 
+If customer service representatives who use Dynamics 365 Contact Center aren't receiving Facebook messages, it's likely because your Facebook app lacks the required permission, or the Facebook users who message your page lack a role in the app. The assignment of roles or permissions might vary slightly, depending on whether the Facebook app is in production or development mode. 
 
 **App in production mode**: 
 - If the customer is using the Facebook page for messaging for the first time, they must request pages_messaging permission from their Facebook app. After the request is approved, any Facebook user can send messages to your business page.

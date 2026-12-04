@@ -1,7 +1,7 @@
 ---
 title: Overview of Workforce Management
 description: Learn how Workforce Management, a key capability of Workforce Engagement Management in Dynamics 365 Customer Service and Dynamics 365 Contact Center, helps organizations forecast demand, optimize staffing, schedule representatives, and track adherence.
-ms.date: 07/14/2026
+ms.date: 12/04/2026
 ms.topic: overview
 author: lalexms
 ms.author: laalexan
@@ -140,6 +140,8 @@ A typical Workforce Management workflow includes the following steps:
 1. Build shift plans based on forecasted demand and staffing needs.
 1. Schedule representatives manually or automatically.
 1. Publish schedules and notify representatives.
+1. Review representative requests, such as time off, shift bids, and shift swaps.
+1. Monitor adherence and intraday performance, and respond to workforce alerts.
 
 ### Related information
 

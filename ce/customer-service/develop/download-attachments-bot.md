@@ -1,7 +1,7 @@
 ---
 title: Download file attachments from an Azure bot
 description: Learn how to download attachments from an Azure bot in the Microsoft Teams channel.
-ms.date: 03/30/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -60,7 +60,7 @@ When file attachments are sent from Dynamics 365 Contact Center to the Azure age
    },
    "attachments ":null,
    "channelData":{
-      "tags":"Channelld-lcw,FromCustomer",
+      "tags":"ChannelId-lcw,FromCustomer",
       "deliveryMode":"bridged",
       "fromUserId":"8:acs:5ecf37b1-110c-4149-ab33-804ffd6b4a33_00000010-61 b9-ab1 d-3dfe-9c3aOd009ea4",
       "amsReferences":[

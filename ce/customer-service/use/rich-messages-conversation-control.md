@@ -1,7 +1,7 @@
 ---
 title: "Send rich messages"
 description: "Learn how to send interactive templates to customers to easily collect and share information."
-ms.date: 07/24/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -30,7 +30,7 @@ Optionally, you can also use the following keyboard shortcuts:
    
    - Type "/rm", followed by &lt;keyword&gt;, to list messages that match the keyword. 
    - Type "/rm", followed by the number sign (#), to list all tags. All rich messages have a tag containing their type. 
-   - Type "/rm", followed by &lt;tagname&gt;&lt;keyword&gt;, to list quick replies that match the tag and keyword.
+   - Type "/rm", followed by &lt;tagname&gt;&lt;keyword&gt;, to list rich messages that match the tag and keyword.
    - Type "/rm", followed by &lt;tagname&gt;, to list all rich messages that match the tag. Additionally, you can also add another tag after the &lt;tagname&gt;. For example, type "/rm", followed by &lt;tagname&gt; &lt;tagname&gt;, to further refine the rich messages matching both the tags.
 
 ## View and send rich messages

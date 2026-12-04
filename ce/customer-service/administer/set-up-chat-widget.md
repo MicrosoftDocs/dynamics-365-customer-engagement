@@ -1,7 +1,7 @@
 ---
 title: Introduction to the chat channel
 description: Learn how to use the chat channel in Dynamics 365 Customer Service and Dynamics 365 Contact Center to help customers with chat features such as quick replies, consult, transfer, whisper, and barge.
-ms.date: 07/31/2026
+ms.date: 12/04/2026
 ms.topic: overview
 author: lalexms
 ms.author: laalexan
@@ -54,10 +54,6 @@ If your organization is concerned about the data collected by this service, you 
 ```html
 data-enable-telemetry="false"
 ```
-### Videos
-
-Learn more about Omnichannel for Customer Service in [Videos](../use/videos.md).
-
 ## Next steps
 
 [Add a chat widget](add-chat-widget.md)  

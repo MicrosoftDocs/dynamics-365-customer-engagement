@@ -1,12 +1,12 @@
 ---
 title: Sentiment monitoring
 description: Learn how supervisors can enable sentiment monitoring to understand customer sentiment across channels and improve customer service.
-ms.date: 07/20/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
-feedback_product_url: https //experience.dynamics.com/ideas/categories/list/?category=a7f4a807-de3b-eb11-a813-000d3a579c38&forum=b68e50a6-88d9-e811-a96b-000d3a1be7ad
+feedback_product_url: https://experience.dynamics.com/ideas/categories/list/?category=a7f4a807-de3b-eb11-a813-000d3a579c38&forum=b68e50a6-88d9-e811-a96b-000d3a1be7ad
 ---
 
 # Sentiment monitoring
@@ -78,7 +78,7 @@ The multi-language sentiment feature supports the following personas: administra
 
 ## Sentiment intensity indicators
 
-Sentiment intensity indicators are an automatic and unbiased measurement of a customer's satisfaction level in real time. These indicators show service representatives and supervisors how a conversation is trending, and give supervisors a real-time gauge to help them decide when they need to step in and assist.
+Sentiment intensity indicators are an automatic estimate of a customer's satisfaction level in real time. These indicators show service representatives and supervisors how a conversation is trending, and give supervisors a real-time gauge to help them decide when they need to step in and assist.
 
 - For service representatives:
 
@@ -131,7 +131,7 @@ Your environment must have the latest version of the application.
 
 ## Install and configure
 
-After you sign up, refer to step 4 in [Enable sentiment analysis](../administer/enable-sentiment-analysis.md) to configure sentiment analysis.
+Sentiment analysis is on by default. To turn it off, or to set alert thresholds for representatives and supervisors, go to [Enable sentiment analysis](../administer/enable-sentiment-analysis.md).
 
 ## Policy notice
 

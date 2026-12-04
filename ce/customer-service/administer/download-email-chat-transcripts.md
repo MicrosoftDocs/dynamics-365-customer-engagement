@@ -2,7 +2,7 @@
 title: Download and email chat transcripts
 description: Learn how to download or email chat transcripts at any time during a chat session in Dynamics 365 Customer Service.
 ms.topic: how-to
-ms.date: 05/28/2026
+ms.date: 12/04/2026
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
@@ -14,7 +14,7 @@ ms.reviewer: laalexan
 
 When your administrator enables download and email options, customers can download or request an email of their chat transcript at any time during a chat session. At the end of the conversation, customers can request a transcript. If the customer requests an email of the chat transcript, the email is sent at the end of the conversation.
 
-**Prerequisite**: Administrators should set up mailboxes before enabling this feature, and must select the **Allow other Dynamics 365 users to send email on your behalf** checkbox for it to work. Learn more in [Send email on behalf of another user](/power-platform/admin/send-email-on-behalf) and [Dynamics 365 Email tab options](/dynamics365/customerengagement/on-premises/basics/set-personal-options#email-tab-options).
+**Prerequisite**: Administrators should set up mailboxes before enabling this feature, and must select the **Allow other Dynamics 365 users to send email on your behalf** checkbox for it to work. Learn more in [Send email on behalf of another user](/power-platform/admin/send-email-on-behalf) and [Email tab options](/power-apps/user/set-personal-options#email-tab-options).
 
 ## Download and email chat transcripts
 

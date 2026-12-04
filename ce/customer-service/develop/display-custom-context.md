@@ -1,12 +1,13 @@
 ---
 title: Display custom context in Conversation summary
 description: Learn how to display custom context variables in the Conversation summary control for conversations.
-ms.date: 07/31/2026
+ms.date: 12/04/2026
 ms.topic: reference
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
 ms.custom: bap-template
+ai-usage: ai-assisted
 ---
 
 # Display custom context in Conversation summary
@@ -49,16 +50,14 @@ To display the context variables in the [Conversation Summary Control of convers
 Example:
 `{\"isDisplayable\":\"true\"," +"\"Value\":\"context variable value as string\"}`
 
-The input value for isDisplayable is a Boolean value (true or false). The input value for Value can be a string, Boolean value, or number.
-
-To display context variables in the ../use/oc-customer-summary.md#view-conversation-summary for conversations that use Microsoft Copilot Studio or Azure bots, include the `isDisplayable` property in the body of the reference/methods/setContextProvider.md method.
-
 The following example displays a string context variable:
 
+```json
 {
   "isDisplayable": true,
   "Value": "Context variable value"
 }
+```
 
 When **isDisplayable** is set to true, the context variable appears on the third tab of the Conversation Summary control. The Value property contains the user's response or other information in string, Boolean, or number format.
 

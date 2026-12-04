@@ -1,7 +1,7 @@
 ---
 title: Use views and filters in the inbox
 description: Learn about the inbox views and filters that are available out of the box in Dynamics 365 Customer Service.
-ms.date: 05/28/2026
+ms.date: 12/04/2026
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
@@ -19,7 +19,7 @@ The following tables contain details about the views and filters that are availa
 | View name | Description | Tables | Table filters |
 |----------|------------|----------|------------|
 | My work items | Shows all work items the customer service representative (service representative or representative) can take action on. Actionable items can include assigned conversations, assigned cases, and emails with the representative listed in the **To**, **Cc**, or **Bcc** field, or listed as the owner, and voicemails assigned to the representative. | Case, Conversation<sup>1</sup>, Email, Voicemail<sup>1</sup> | Case:<br><ul><li>Work items assigned to me</li></ul>Conversation:<ul><li>Assigned</li></ul><br>Email:<ul><li>Emails assigned to me</li><li>Emails sent to me</li></ul>Voicemail:<ul><li>Assigned</li></ul> |
-| Open work items | Shows work items that are available for the representative to pick up. Work items can include cases that are assigned to a team or apart of private queues the representative is a member of, open conversations, emails owned by a team or private queue that the representative is a member of, and unassigned voicemails. | Case, Conversation<sup>1</sup>, Email, Voicemail<sup>1</sup> | Case:<br><ul><li>Work items in my teams</li><li>Work items in my queues</li></ul>Conversation:<ul><li>Unassigned</li></ul>Email:<ul><li>Emails in my teams</li><li>Emails in my queues |
+| Open work items | Shows work items that are available for the representative to pick up. Work items can include cases that are assigned to a team or are part of private queues that the representative is a member of, open conversations, emails owned by a team or private queue that the representative is a member of, and unassigned voicemails. | Case, Conversation<sup>1</sup>, Email, Voicemail<sup>1</sup> | Case:<br><ul><li>Work items in my teams</li><li>Work items in my queues</li></ul>Conversation:<ul><li>Unassigned</li></ul>Email:<ul><li>Emails in my teams</li><li>Emails in my queues |
 | Closed work items | Shows work items already acted on. Work items already acted on can include cases in the closed state, conversations that are resolved, and voicemails that are resolved. | Case, Conversation<sup>1</sup>, Voicemail<sup>1</sup> | Case:<br><ul><li>Resolved work items assigned to me</li></ul>Conversation:<ul><li>Resolved</li></ul>Voicemail:<ul><li>Resolved</li></ul>|
 
 <sup>1</sup> Applies if provisioned in and configured for the environment.

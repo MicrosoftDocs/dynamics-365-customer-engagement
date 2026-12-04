@@ -3,11 +3,12 @@ title: Configure a post-call survey in the voice channel
 description: Learn about how to configure a post-call survey for the voice channel in Dynamics 365 Contact Center.
 author: lalexms
 ms.author: laalexan
-ms.date: 05/28/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 ms.collection:
 ms.reviewer: laalexan
 ms.custom: bap-template
+ai-usage: ai-assisted
 ---
 
 # Configure a post-call survey
@@ -19,7 +20,7 @@ ms.custom: bap-template
 > [!IMPORTANT]
 > From August 01, 2025, the post-call survey option on the **Language** tab of voice workstream is deprecated. Learn more in [Deprecations](/dynamics365/contact-center/implement/deprecations-contact-center). We recommend that you use [Configure feedback surveys using Copilot Studio](/dynamics365/contact-center/administer/configure-surveys).
 
-Post-call surveys help measure customer satisfaction in the contact center. Surveys are also an incentive for is AI agents (agents) to provide high-quality service. You can configure the survey to take place immediately after the call so that customers can provide their feedback while the conversation is fresh on their minds.
+Post-call surveys help measure customer satisfaction in the contact center. Surveys also encourage representatives to provide high-quality service. You can configure the survey to take place immediately after the call so that customers can provide their feedback while the conversation is fresh on their minds.
 
 The experience discussed in this article is for survey agents that you create in Copilot Studio. You can also configure a survey template in the admin center. Learn more in [Configure feedback surveys using Copilot Studio](/dynamics365/contact-center/administer/configure-surveys).
 
@@ -80,12 +81,7 @@ You can add messages or questions to a Copilot Studio IVR agent to create a post
 > [!Note]
 > Enabling the post-call survey feature isn't required for the customer service representative (service representative or representative) initiated scenario.
 
-To route the customer to the survey agent automatically after the agent hangs up, perform the following steps:
-
-1. In the Copilot Service admin center or Contact Center admin center app, select your voice workstream, and then select **Edit** next to the pencil icon to modify the settings.
-1. Under **Language**, scroll to the bottom of the dialog, and then toggle **Post-call survey** to **On**.
-1. From the dropdown menu, select the survey agent.
-1. Select **Confirm**.
+To route the customer to a survey agent automatically after the representative hangs up, follow the steps in [Enable the post-call survey for the voice channel](/dynamics365/contact-center/administer/configure-surveys#enable-the-post-call-survey-for-the-voice-channel).
 
 ## Set up agent-initiated survey
 
@@ -111,7 +107,7 @@ When answered, this sends the user to the agent's greeting topic.
 You can review the survey results on the **Analytics > Sessions** tab.
 
    > [!div class="mx-imgBorder"]
-   > ![Dashboard](../media/pva-view-survey-results.png)
+   > ![Survey results on the Analytics Sessions tab in Copilot Studio.](../media/pva-view-survey-results.png)
 
 ### Related information
 

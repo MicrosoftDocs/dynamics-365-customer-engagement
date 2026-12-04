@@ -1,7 +1,7 @@
 ---
 title: Configure Microsoft Teams chats
 description: Learn how to configure Microsoft Teams chat functionality for customer service representatives in Dynamics 365 Contact Center.
-ms.date: 07/31/2026
+ms.date: 12/04/2026
 author: lalexms
 ms.author: laalexan
 ms.topic: how-to
@@ -19,7 +19,7 @@ search.audienceType:
 You can configure Microsoft Teams chat for customer service representatives (service representatives or representatives) in Copilot Service workspace, Customer Service Hub, and your custom apps. Teams chat is also available in other customer engagement apps such as Dynamics 365 Field Service and Dynamics 365 Sales.
 
 > [!NOTE]
-> Teams chat is already enabled for Copilot Service workspace and Customer Service Hub, and you can select other apps that you want to enable it for. 
+> Teams chat is already enabled for Copilot Service workspace and Customer Service Hub, and you can select other apps that you want to enable it for. Customer Service Hub isn't available for new organizations with Enterprise licenses. Learn more in [Deprecations in Customer Service](../implement/deprecations-customer-service.md#customer-service-hub-app-is-removed-for-new-organizations-with-enterprise-licenses). 
 
 When the feature is enabled for an app, representatives who work on customer records can start a new chat or connect an existing chat to a record. They can collaborate efficiently without switching context or leaving the application. Connecting the associated chats to a record can help representatives maintain all the chats related to the record in one place. You can also configure an optional introduction note that representatives can use to provide further context when collaborating in Teams.
 
@@ -208,7 +208,7 @@ The following table details the apps and security roles where the disconnect cha
 |---------|-----------|
 |Admin    |System admin  |
 |Customer Service apps | CSR manager<br>Customer Service Representative |
-|Dynamics 365 Contact Center | OC admin<br>OC supervisor<br>OC agent |
+|Dynamics 365 Contact Center | Omnichannel administrator<br>Omnichannel supervisor<br>Omnichannel agent |
 
 
 **To edit disconnect chat rights to security roles:**
@@ -231,9 +231,8 @@ The following table details the apps and security roles where the disconnect cha
 
 The following table summarizes whether a user can disconnect a connected chat based on the rights assigned to them. You can use the table as a guide for how to use these chat rights to help you configure a secure and effective collaboration experience for your business and users.
 
-| Scenario | Scenario | Scenario | Scenario | Scenario | Result |
+| Record is user/team-owned and current user is owner | Current user was most recent to connect chat | **Record owner can disconnect chats** toggle is on | **Chat connector can disconnect chat** toggle is on | Global disconnect chat permissions are assigned to user | User can disconnect? |
 |----|----|----|----|----|----|
-| Record is user/team-owned and current user is owner | Current user was most recent to disconnect chat | "Record owner can disconnect chat" toggle is on | "Chat creator can disconnect chat" toggle is on | Global disconnect chat permissions are assigned to user | User can disconnect? |
 |Y |Y/N |N |N |N |N |
 |Y |Y/N |Y |Y/N |Y/N |Y |
 |Y/N |Y |N |N |N |N |

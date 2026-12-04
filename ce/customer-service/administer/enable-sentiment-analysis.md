@@ -1,7 +1,7 @@
 ---
 title: Enable real-time customer sentiment with sentiment analysis
 description: Analyze real-time customer sentiment to improve team performance and customer satisfaction.
-ms.date: 08/31/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -43,7 +43,7 @@ You can enable sentiment analysis in the Copilot Service admin center app.
     > [!div class=mx-imgBorder]
     > ![Enable sentiment analysis.](../media/monitor-real-time.png "Enable sentiment analysis")
 
-After you enable real-time customer sentiment, you can view scores in the [Omnichannel Insights dashboards](../implement/configure-historical-sentiment-dashboard-supervisor.md).
+After you enable real-time customer sentiment, supervisors can view sentiment in the [Ongoing conversation report](../use/realtime-ongoing.md) and in [Omnichannel historical analytics](../use/omnichannel-analytics-insights.md).
 
 ## Service representative settings
 

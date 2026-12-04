@@ -5,7 +5,7 @@ author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
 ms.topic: overview
-ms.date: 05/28/2026
+ms.date: 12/04/2026
 
 ---
 
@@ -27,9 +27,8 @@ Service representatives can use collaboration features to find experts, chat wit
 
 Representatives can start a new chat or link an existing chat to a record in Teams without switching context or leaving the application. Linking all the associated chats to a record can help representatives maintain the chats in one place. Learn more in [Configure Teams chat](configure-teams-chat.md)
 
-## Customer support swarming using Teams
-
-Customer support swarming helps representatives quickly resolve issues by bringing together the right experts across your business. Learn more in [Configure customer support swarming](configure-customer-support-swarming.md)
+> [!NOTE]
+> Customer support swarming is deprecated and no longer supported as of February 8, 2026. Use Teams chat to collaborate with experts directly from a record. Learn more in [Deprecations in Customer Service](../implement/deprecations-customer-service.md#customer-support-swarming-is-deprecated).
 
 ## Share Dynamics 365 records within Microsoft Teams conversations
 
@@ -37,6 +36,4 @@ Representatives can share the record of the chat conversation and let participan
 
 ### Related information
 [Configure Teams chat](configure-teams-chat.md)  
-[Use Teams chat](../use/use-teams-chat.md)  
-[Configure customer support swarming](configure-customer-support-swarming.md)  
-[Use customer support swarming to resolve customer issues](../use/use-customer-support-swarming.md)
+[Use Teams chat](../use/use-teams-chat.md)
