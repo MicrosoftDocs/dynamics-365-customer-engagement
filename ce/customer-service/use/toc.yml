@@ -332,6 +332,8 @@
             href: /dynamics365/contact-center/administer/workforce-management-set-up-work-hours?context=/dynamics365/context/customer-service-use-context
           - name: Set up and manage planning groups
             href: /dynamics365/contact-center/use/workforce-management-use-planning-groups?context=/dynamics365/context/customer-service-use-context
+          - name: Set up operating calendars
+            href: /dynamics365/contact-center/use/workforce-management-set-up-operating-calendars?context=/dynamics365/context/customer-service-use-context
         - name: Forecasting
           items: 
           - name: Overview of forecasting
