@@ -326,6 +326,10 @@
           href: workforce-management-overview.md
         - name: Workforce setup
           items:
+          - name: Set up users with roles and skills
+            href: /dynamics365/contact-center/administer/workforce-management-user-management?context=/dynamics365/context/customer-service-use-context
+          - name: Set up user work hours
+            href: /dynamics365/contact-center/administer/workforce-management-set-up-work-hours?context=/dynamics365/context/customer-service-use-context
           - name: Set up and manage planning groups
             href: /dynamics365/contact-center/use/workforce-management-use-planning-groups?context=/dynamics365/context/customer-service-use-context
         - name: Forecasting
