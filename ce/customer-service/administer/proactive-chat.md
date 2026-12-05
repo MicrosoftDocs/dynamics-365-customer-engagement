@@ -1,7 +1,7 @@
 ---
 title: Configure proactive chat
 description: Learn how to enable and configure proactive chat in Dynamics 365 Contact Center and how it works at runtime.
-ms.date: 07/31/2026
+ms.date: 12/04/2026
 ms.topic: reference
 author: lalexms
 ms.author: laalexan
@@ -34,7 +34,7 @@ When proactive chat is enabled, the chat invitation is displayed to customers ba
 The customer can accept the chat invitation or close it. If the customer doesn't accept, the chat invitation is closed automatically after a minute. The one-minute timer for automatic closure can't be configured.
 
 
-## Agent experience of proactive chat
+## Representative experience of proactive chat
 
 When a customer accepts the proactive chat invitation, a service representative receives the notification.
 

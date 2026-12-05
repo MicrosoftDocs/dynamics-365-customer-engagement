@@ -4,7 +4,7 @@ description: Learn how to monitor calls in the voice channel for Omnichannel for
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
-ms.date: 07/31/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 ms.custom: bap-template
 ---
@@ -51,9 +51,9 @@ When you join a conversation, you get access to call controls that you can use t
 [Introduction to the voice channel](../administer/voice-channel.md)  
 [Set up the voice channel](../administer/voice-channel-install.md)  
 [Set up outbound calling](../administer/voice-channel-outbound-calling.md)  
-[Route incoming calls to representatives](../voice-channel-route-queues.md)  
-[Add Azure Bot Service for conversational IVR](../voice-channel-azure-bot-service.md)  
-[View voice calls usage](../administer/voice-channel-usage.md)  
+[Set up inbound calling](../administer/voice-channel-inbound-calling.md)  
+[Set up IVR agents in the voice channel using Copilot Studio](../administer/voice-channel-pva-bots.md)  
+[View and understand the Voice report in Omnichannel real-time analytics](realtime-voice-dashboard.md)  
 [Configure post-call survey](../administer/voice-channel-survey.md)  
 
 [!INCLUDE[footer-include](../../includes/footer-banner.md)]

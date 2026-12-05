@@ -1,7 +1,7 @@
 ---
 title: Set up visitor location detection
 description: Set up visitor location detection and create a geo location provider record in Dynamics 365 Contact Center.
-ms.date: 08/31/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -18,7 +18,7 @@ You can configure your chat widget to detect a visitor's location based on their
 > - [Bing Maps for Enterprise](/bingmaps/coverage/) is deprecated. This feature is available to existing Bing Maps for Enterprise customers until June 30, 2028, but isn't available for new customers or customers using Azure Maps.
 > - If a customer turns off location sharing from their web browser, the location can't be detected even if you enable location detection.
 
-To enable location detection, you must first get your Bing Maps API key and create a geo location provider record. After you create a geo location provider record, you must add it in the **Location** tab of the appropriate chat widgets to enable location detection. Learn how to get the Bing Maps API key in [Getting a Bing Maps Key](/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key).
+To enable location detection, you must first get your Bing Maps API key and create a geo location provider record. After you create a geo location provider record, you must select it for **Customer location detection** on the **Behaviors** tab of the appropriate chat widgets. Learn how to get the Bing Maps API key in [Getting a Bing Maps Key](/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key).
 
 ## Prerequisite
 

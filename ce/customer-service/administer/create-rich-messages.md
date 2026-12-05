@@ -1,12 +1,12 @@
 ---
 title: Create rich messages
 description: Learn how to create, publish, and update rich messages in Omnichannel for Customer Service.
-ms.date: 07/24/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
-ms.custom: bap=template
+ms.custom: bap-template
 ---
 
 # Create rich messages
@@ -44,7 +44,7 @@ These messages are currently supported in several key channels, each with varyin
 - Suggested reply
 - Time picker
 - Video rich link
-- Website right link 
+- Website rich link
 
 ## Create a new rich media message (preview for Live Chat and WhatsApp)
 
@@ -131,7 +131,7 @@ To associate rich messages with a workstream, complete the following steps:
 
 ### Suggested replies 
 (Applies to: Live Chat and WhatsApp)
-- **Title**: This is an introductory message appears before the reply button. For Live Chat, the limis is 2,000 characters. For WhatsApp, the limit is 1,204 characters. If a suggested replies template is configured to support both channels and the limit for WhatsApp is exceeded, the admin has the option to specify an alternative title for WhatsApp.
+- **Title**: This introductory message appears before the reply buttons. For Live Chat, the limit is 2,000 characters. For WhatsApp, the limit is 1,204 characters. If a suggested replies template is configured to support both channels and the limit for WhatsApp is exceeded, the admin has the option to specify an alternative title for WhatsApp.
 - **Add reply buttons**
    - For Live Chat:
       - Add up to 10 buttons, with a minimum of two buttons required.
@@ -172,7 +172,7 @@ You can use a rich media format to present a scrollable list of options, each co
 2. Add questions: You can add up to 10 questions of any type.
    	- Question: Specify the question text. The character limit is 300 characters.
    	- Question type: From the dropdown, select one of the following question types. Each has their own properties, as follows:
-   	    - Single line input: Use this question type for concise responses. Ideal for questions such as email address of phone number.
+   	    - Single line input: Use this question type for concise responses. Ideal for questions such as email address or phone number.
    	      - Response type (optional): A dropdown with text, number, email, URL, and phone number options. For types other than text, a regex specific to the type is applied.
    	      - Placeholder text (optional): The default text that appears inside the input box before the user enters a response.
    	      - Regular expression: A pattern used to validate the format of a customer's response.
@@ -189,14 +189,14 @@ You can use a rich media format to present a scrollable list of options, each co
    	    - Dropdown: Presents a dropdown menu of predefined options from which the customer can choose one only.
    	      - Option title: The label that appears for each option in the dropdown menu. The maximum allowed value is 30 characters.
    	      - Option value: While option title is what the customer views, the system references each option with a value. When a customer selects an option, the customer service representative sees the option value of the option the customer selected only.
-   	    - Date picker: Allows the customer to select a specifc date from a defined range.
+   	    - Date picker: Allows the customer to select a specific date from a defined range.
    	      - Min: Start of date range from which the customer can select a date.
    	      - Max: End of date range from which the customer can select a date.
    	  
 
 ### Custom JSON 
 
-Admins can use custom JSON to design a custom rich media message using Microsoft’s adaptive card technology. Learn more in [Designer | Adaptive Cards](https://adaptivecards.io/designer/). 
+Admins can use custom JSON to design a custom rich media message using Microsoft’s adaptive card technology. Learn more in [Designer | Adaptive Cards](https://adaptivecards.microsoft.com/designer). 
 
 > [!Note]
 > Element IDs can't include spaces. 
@@ -512,7 +512,7 @@ Single-select questions can be used to quickly select a single option from a set
    
    c. **Image link** (Optional): The image displayed to customers within the list picker's message and customer's response message. Image URLs must be a valid image type, and do not support videos or GIFs.<br>
 
-      For example, let's say we want to ask a Contoso customer to select the model of expresso maker that they own. The representative needs the model number, but a customer might only know the model by its name or image. In this instance, we would provide the following content:<br>
+      For example, let's say we want to ask a Contoso customer to select the model of espresso maker that they own. The representative needs the model number, but a customer might only know the model by its name or image. In this instance, we would provide the following content:<br>
       
       |Type | Description | Notes |
       |--------|-----------|-------------|
@@ -685,7 +685,7 @@ Within the designer, the first fields are related to the message that appears wi
 ### Related information
 
 [Configure Apple Messages for Business](configure-apple-messages-for-business-channel.md)  
-[Understand and create workstreams](create-workstreams.md)  
+[Create and manage workstreams](create-workstreams.md)  
 [Set up unified routing for records](set-up-record-routing.md)  
 [Configure automated messages](configure-automated-message.md)  
 [Configure a post-conversation survey](configure-post-conversation-survey.md)  

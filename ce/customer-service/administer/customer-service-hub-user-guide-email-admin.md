@@ -1,7 +1,7 @@
 ---
 title: Configure email
 description: Learn how to configure enhanced email settings, attachment limits, and blocked file types for email in Dynamics 365 customer engagement apps.
-ms.date: 06/19/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -75,7 +75,7 @@ You can manage file size limits for email file attachments by completing the fol
 
 When a representative selects **New Email** from the Timeline, you can choose to display the email editor either as a pop-up window or in a new tab. If you enable the email pop-up editor setting, representatives see the following experience:
 
-   :::image type="content" source="../media/email-popup-mini.png" alt-text="Enhanced quick case form" lightbox="../media/email-popup.png":::
+   :::image type="content" source="../media/email-popup-mini.png" alt-text="Email editor open as a pop-up window over the timeline." lightbox="../media/email-popup.png":::
 
 Perform the following steps to display the email editor as a pop-up window:
 

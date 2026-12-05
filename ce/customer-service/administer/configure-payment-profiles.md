@@ -1,7 +1,7 @@
 ---
 title: Configure payment profiles
 description: Learn how to configure payment profiles for Apple Messages for Business in Dynamics 365 Customer Service.
-ms.date: 08/31/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -88,7 +88,7 @@ Before you add an Apple Pay payment profile, complete the Apple Pay integration 
 ### Related information
 
 [Configure Apple Messages for Business](configure-apple-messages-for-business-channel.md)  
-[Understand and create workstreams](../work-streams-introduction.md)  
+[Create and manage workstreams](create-workstreams.md)  
 [Configure automated messages](configure-automated-message.md)  
 [Configure a post-conversation survey](configure-post-conversation-survey.md)  
 [Skill-based routing](overview-skill-work-distribution.md)  

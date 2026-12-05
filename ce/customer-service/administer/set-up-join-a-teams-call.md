@@ -1,7 +1,7 @@
 ---
 title: Set up Join a Teams call for customer service representatives
 description: Learn how to set up Join a Teams call in Dynamics 365 Customer Service.
-ms.date: 05/28/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -46,6 +46,5 @@ If you want to complete the configuration for custom agent profiles, start with 
 
 ### Related information
 
-[Configure Teams ](../use/oc-customer-summary.md) <br>
 [Use Join a Teams call](../use/join-a-teams-call.md) <br>
 [Configure Teams chat in Customer Service](configure-teams-chat.md)

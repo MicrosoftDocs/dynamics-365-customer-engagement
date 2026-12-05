@@ -1,7 +1,7 @@
 ---
 title: Create quick replies
 description: Learn how to set up quick replies for representatives in Copilot Service admin center.
-ms.date: 06/30/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -104,7 +104,7 @@ For example, when you set up a live chat widget or Facebook page, the quick repl
 [Configure a pre-conversation survey](configure-pre-chat-survey.md)  
 [Create and manage operating hours](create-operating-hours.md)  
 [Create chat authentication settings](create-chat-auth-settings.md)  
-[Embed chat widget in Power Apps portals](embed-chat-widget-portal.md)  
+[Embed chat widget in your website or portal](embed-chat-widget-portal.md)  
 [Language settings for representatives](/powerapps/user/set-personal-options)
 
 

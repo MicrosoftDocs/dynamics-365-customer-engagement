@@ -1,7 +1,7 @@
 ---
 title: Download Dynamics 365 Contact Center transcripts in bulk
 description: "Learn how to download transcripts and attachments in bulk from Dynamics 365 Contact Center by using Dataverse Web API requests."
-ms.date: 07/31/2026
+ms.date: 12/04/2026
 ms.topic: reference
 author: lalexms
 ms.author: laalexan
@@ -67,7 +67,7 @@ A control message is of no visual value and indicates an event like service repr
     "from": null
 },
 ```
-A system message is a special type of message displayed to the customer regarding events during the conversations. For example, when an service representative joins, when an service representative disconnects, and when a new service representative joins.
+A system message is a special type of message displayed to the customer regarding events during the conversations. For example, when a service representative joins, when a service representative disconnects, and when a new service representative joins.
 
 ```http
 {
@@ -101,7 +101,7 @@ A system message is a special type of message displayed to the customer regardin
 },
 ```
 
-Text messages exchanged during the chat between agent and customer appear as follows:
+Text messages exchanged during the chat between the service representative and the customer appear as follows:
 
 ```http
 {

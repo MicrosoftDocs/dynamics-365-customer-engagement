@@ -1,7 +1,7 @@
 ---
 title: Configure the email experience in customer engagement apps 
 description: Learn how to configure the email editor, template builder, and signature builder in Dynamics 365 customer engagement apps.
-ms.date: 10/15/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -92,7 +92,7 @@ Enabling user-configured settings for an email form consists of the following st
    The settings now apply to the form when you create an email.
 
 >[!Note]
->If you're using a workflow to populate email content in rich text editor fields that aren't in Timeline and you experience issues with inline images not rendering properly, you must use the msdyn_EmailRTEconfig_reference.js plugin.
+>If you're using a workflow to populate email content in rich text editor fields that aren't in Timeline and you experience issues with inline images not rendering properly, you must use the msdyn_EmailRTEconfig_reference.js web resource.
 
 ### Add the required permissions for related tables
 
@@ -100,7 +100,7 @@ Enabling user-configured settings for an email form consists of the following st
 
 ### Add the language filter in the email template selection view
 
-To enable the language filter for the [enhanced email template selection](/power-apps/user/insert-email-template#new-email-template-selection-window) window, complete the following steps:
+To enable the language filter for the [enhanced email template selection](/power-apps/user/insert-email-template#enhanced-email-template-selection-dialog) window, complete the following steps:
 
 1. Navigate to **Settings** > **Advanced Settings**.
 1. Select **Customizations** > **Customize the System**.

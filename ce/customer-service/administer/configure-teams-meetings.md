@@ -1,7 +1,7 @@
 ---
 title: Enable Microsoft Teams meetings in Customer Service
 description: Learn how to enable Microsoft Teams meetings functionality in Dynamics 365 Customer Service and Dynamics 365 Copilot Service workspace.
-ms.date: 06/30/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -37,7 +37,7 @@ To enable Teams integration in Customer Service, the following prerequisites mus
 
 Complete the following steps to enable Teams meeting integration.
 
-1. In the site map of Copilot Service admin center or Contact Center admin center, go to **Support experience** > **Collaboration**.
+1. In the site map of Copilot Service admin center, go to **Support experience** > **Collaboration**.
     
 1. In **Meeting integration using Teams (preview)**, select **Manage**.
    
@@ -82,14 +82,9 @@ The side panel helps representatives quickly view and update details of the rela
 
 ## Enable Teams meetings to be added to your Outlook calendar
 
-To see appointments in Teams, enable mailbox record integration by following these steps.
+To see appointments in Teams, set **Appointments, Contacts, and Tasks** to **Server-Side Synchronization** for each representative's mailbox. Then approve, test, and enable the mailbox in the Power Platform admin center. Learn more in [Connect to Exchange Online](/power-platform/admin/connect-exchange-online).
 
-1. In Dynamics 365, go to **Settings** > **Email Configuration** > **Mailboxes**.
-1. Select the mailbox record, and then select **EDIT** on the ribbon.
-1. For **Appointments, Contact, and Tasks**, select **Server-Side Synchronization**.
-1. Select the mailbox record, and then select **APPROVE EMAIL** on the ribbon.
-1. Select the mailbox record again, and then select **TEST & ENABLE MAILBOX** on the ribbon.
-1. Refresh the record until you see **Success** for the status. Then you can create an appointment with a Teams meeting and it is added to the Teams calendar.
+After the mailbox test succeeds, appointments that you create with a Teams meeting are added to the Teams calendar.
 
    
 ### Related information

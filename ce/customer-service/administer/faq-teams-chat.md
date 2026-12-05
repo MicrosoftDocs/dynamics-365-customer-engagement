@@ -1,7 +1,7 @@
 ---
 title: FAQ about Teams chat in Customer Service
 description: Learn about the frequently asked questions (FAQ) about setting up Teams chat in customer engagement apps.
-ms.date: 05/28/2026
+ms.date: 12/04/2026
 ms.topic: how-to
 author: lalexms
 ms.author: laalexan
@@ -15,7 +15,7 @@ ms.custom: bap-template
 
 View answers to questions about setting up Teams chat in customer engagement apps.
 
-## How do I turn off Teams collaboration?
+## How do I turn off Teams chat?
 
 1. In the site map of Copilot Service admin center, in **Support experience**, select **Collaboration**.
     
